@@ -1,0 +1,38 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="manifest" href="/gold-forecastor/manifest.webmanifest"><link rel="icon" type="image/png" sizes="192x192" href="/gold-forecastor/icon-192.png"><link rel="apple-touch-icon" href="/gold-forecastor/icon-192.png"><meta name="theme-color" content="#0f1115"><title>이벤트 분석 — US Home Prices</title><style>
+a.zoom img{max-width:100%;border:1px solid #2a2f3a;border-radius:6px;margin:6px 0;cursor:zoom-in}
+html{background:#0f1115}body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;margin:0 auto;max-width:960px;padding:12px 16px;color:#e6e6e6;line-height:1.5;background:#0f1115}
+h1{font-size:1.4em;color:#f2f2f2}.note h2{font-size:1.55em;border-bottom:2px solid #c9a227;padding-bottom:4px;margin-top:1.8em}h2{border-bottom:2px solid #c9a227;padding-bottom:4px;color:#f2f2f2}h3,h4{color:#f2f2f2}
+table{border-collapse:collapse;width:100%;font-size:.88em;display:block;overflow-x:auto;margin:.6em 0}
+th,td{border:1px solid #333a45;padding:4px 6px;text-align:left;vertical-align:top;background:#161920}th{background:#2a2614;color:#f2c14e}
+tr.ban td{background:#3a1c1c;color:#ffd6d6}tr.warn td{background:#3a2a12;color:#ffe2b8}tr.ign td{background:#1a1c21;color:#8d8d8d}
+.muted{color:#8d8d8d;font-size:.9em}.note{border:1px solid #2a2f3a;padding:8px 12px;border-radius:6px;overflow-x:auto;background:#12151b}
+a{color:#8ab4f8}a:visited{color:#b39ddb}code{background:#1f2430;color:#f2c14e;padding:0 3px;border-radius:3px}pre{background:#1f2430;padding:8px;border-radius:6px;overflow-x:auto}
+blockquote{border-left:3px solid #444c5c;margin:.6em 0;padding:.2em .9em;color:#cfd3da}hr{border:0;border-top:1px solid #2a2f3a}strong{color:#fff}
+details.co{margin:1em 0;border:1px solid #2a2f3a;border-left:4px solid #666;border-radius:6px;background:#161920;overflow:hidden}
+details.co>summary{cursor:pointer;font-weight:700;list-style:none;padding:.5em .9em;background:rgba(255,255,255,.06);font-size:1.02em;line-height:1.4;color:#f2f2f2}
+details.co>:not(summary){margin-left:.9em;margin-right:.9em}
+details.co ul{margin:.5em 0 .5em 1.1em;padding-left:.4em}details.co li{margin:.3em 0}details.co li>ul{margin-top:.15em}
+details.co p{margin:.7em 0;line-height:1.65}details.co>p:first-of-type{margin-top:.7em}details.co>p:last-of-type,details.co>ul:last-of-type,details.co>table:last-of-type{margin-bottom:.8em}
+details.co>summary::before{content:'▸ ';color:#999}details.co[open]>summary::before{content:'▾ '}
+details.co-warning{border-left-color:#d9822b}details.co-warning>summary{background:rgba(217,130,43,.18)}
+details.co-danger{border-left-color:#e5533d}details.co-danger>summary{background:rgba(229,83,61,.18)}
+details.co-info{border-left-color:#3a7bd5}details.co-info>summary{background:rgba(58,123,213,.18)}
+details.co-tip,details.co-success{border-left-color:#3cab6e}details.co-tip>summary,details.co-success>summary{background:rgba(60,171,110,.18)}
+</style></head><body><p><a href="../calendar.html">← 캘린더</a> · <a href="index.html">이벤트 목록</a></p><div class="note"><h1>US Home Prices (FHFA · S&amp;P Cotality Case-Shiller) — 이벤트 프로필 (후보 가족)</h1>
+<details class="co co-tip" open><summary>📖 쉽게 — 09:00 ET 의 집값 지수 두 개, 금은 평소 09:00 과 같게 움직임</summary><ul><li><strong>간단히</strong>: 두 달 전 미국 집값이 얼마나 올랐나. 늦게 나오는 지표라 연준 기대를 거의 바꾸지 못합니다.</li><li><strong>금값에 주는 영향</strong>: 실측 5분 중앙 6.1달러, 지표 없는 평일 09:00 은 5.5달러 — 차이가 거의 없습니다.</li></ul></details>
+<blockquote>숫자 출처: <code>/Volumes/MyNas/Analysis/gold_events/candidates/US_Home_Prices_sim.md/.csv</code> · <code>US_0900_control_noMacro_sim.md/.csv</code>(GC(Gold futures (COMEX ticker), COMEX 금 선물 종목코드) 1분봉 2025-07-29~2026-10-14, 시뮬 2026-12-29) · <code>surprise/US Home Prices_surprise.md</code>. 매매 조언 아님.</blockquote>
+<h2>1. 무엇·언제</h2>
+<ul><li>S&amp;P Cotality Case-Shiller: 매월 마지막 화요일 <strong>09:00 ET</strong>(겨울 23:00 / 서머타임 22:00 KST, 미국 세션). FHFA(Federal Housing Finance Agency, 연방주택금융청) 월간 HPI(House Price Index, 주택가격지수)는 이번 달 같은 날 — https://www.tapeandodds.com/case-shiller-october-2026/ (과거 모든 달이 동시였는지는 (미확인)).</li><li>과거 일시 15건: Investing 이력표 https://www.investing.com/economic-calendar/s-p-cs-composite-20-hpi-n.s.a.-329 (표시 KST 22/23시 = 같은 날 09:00 ET) → <code>candidates/US_Home_Prices_dates.csv</code>.</li><li>다음: <strong>2026-12-29 09:00 ET / 23:00 KST</strong>(10월분), 그다음 2027-01-26(11월분) — https://www.tapeandodds.com/case-shiller-october-2026/</li><li>분류 제안 <code>macro_us</code> · 일정 신뢰도 <code>high</code>.</li></ul>
+<h2>2. 왜 금을 움직이나</h2>
+<p>집값↑ → 주거비 물가 끈적 → 금리 높게 오래 → 금↓ (이론상, 약함). 두 달 묵은 값이라 새 정보가 적습니다. 상세: <a href="../events/US Home Prices.html">01_메커니즘 조사</a></p>
+<h2>3. 과거 영향 실측</h2>
+<table><tr><th>실측 가족</th><th>n</th><th>1분 중앙/p90 (%)</th><th>5분 중앙/p90 (%)</th><th>15분 중앙/p90 (%)</th><th>60분 중앙/p90 (%)</th><th>진정 중앙/p90 (분)</th><th>거래량×</th><th>p99 초과</th><th>제안 등급</th></tr><tr><td>US Home Prices</td><td>15</td><td>0.088/0.195</td><td>0.132/0.224</td><td>0.194/0.435</td><td>0.504/0.765</td><td>0/21</td><td>0.67</td><td>0.00</td><td>무시</td></tr><tr><td>2025-10-28 제외</td><td>14</td><td>—</td><td>0.128/0.213</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>무시</td></tr><tr><td>대조: 09:00 ET 지표 없는 평일</td><td>167</td><td>0.076/0.170</td><td>0.125/0.284</td><td>0.202/0.476</td><td>0.413/1.058</td><td>0/19</td><td>0.92</td><td>0.04</td><td>—</td></tr></table>
+<ul><li>달러: 5분 중앙 <strong>6.1</strong> / p90 <strong>10.5</strong> · 15분 8.4/22.8 · 60분 23.7/35.9. 대조 5분 5.5/13.2.</li><li>60분 창에는 10:00 ET 의 Conference Board 소비자신뢰가 15건 모두 섞여 있어(<code>event_occurrences.csv</code>) 주택가격 단독 효과가 아닙니다.</li><li>이상치: 2025-10-28 5분 15.5달러(0.376%). 같은 아침 금은 미·중 무역 기대로 급락 중이었습니다(https://www.investopedia.com/the-price-of-gold-continues-sliding-investors-should-monitor-these-critical-levels-11838288) → <strong>분리 불가</strong>.</li><li>놀람(20개 도시 y/y, 실제−Investing 컨센, n=15): |놀람| vs 5분 Spearman ρ <strong>0.50</strong>, 15분 0.40, 부호 일치율(상회→금↓) <strong>0.38</strong>(n=13). 상위 문턱 |놀람| ≥0.20%p 는 참고만 — 방향 정보는 없다고 봅니다.</li></ul>
+<h2>4. 차단 창 제안</h2>
+<p>무시 → 창 없음.</p>
+<h2>5. 다음 발생</h2>
+<p>2026-12-29 09:00 ET / 23:00 KST — <a href="../events/US Home Prices/2026-12-29.html">2026-12-29</a>. 컨센 +2.4% y/y, 이전 +2.6%(Investing).</p>
+<h2>6. 조사 과제</h2>
+<ul><li>FHFA 와 케이스실러가 다른 날 나온 달이 있는지 확인. 2027 일정표 확인.</li></ul>
+<h2>7. 사람 메모</h2>
+<ul><li>(봇, 2026-12-29) 신규 가족 run 생성.</li></ul></div></body></html>
