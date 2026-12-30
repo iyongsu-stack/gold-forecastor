@@ -718,17 +718,6 @@ DESCRIPTION:Sunday Globex open | 등급 주의 | window 18:00-19:00 ET\n출
 URL:https://www.cmegroup.com/trading-hours.html
 END:VEVENT
 BEGIN:VEVENT
-UID:a4125aac2a0e02ddd25f@goldforecastor
-DTSTAMP:20261101T000000Z
-DTSTART:20261230T131000Z
-DTEND:20261230T134500Z
-SUMMARY:[주의] ADP National Employment Report
-DESCRIPTION:ADP | 등급 주의 | rule: Wednesday before first-Friday NFP (
- ADP published through 2025 shutdown)\; ADP weekly pulse (Tue) not listed\n
- 출처: https://adpemploymentreport.com/
-URL:https://adpemploymentreport.com/
-END:VEVENT
-BEGIN:VEVENT
 UID:4e84cf421d6bb1549ecf@goldforecastor
 DTSTAMP:20261101T000000Z
 DTSTART:20261230T185500Z
@@ -812,14 +801,15 @@ DESCRIPTION:China RatingDog PMI | 등급 주의 | rule: 1st CN business day
 URL:https://www.pmi.spglobal.com/Public/Release/ReleaseDates
 END:VEVENT
 BEGIN:VEVENT
-UID:ff5e44adecc487c7d953@goldforecastor
+UID:aa19e21a366c723d5b74@goldforecastor
 DTSTAMP:20261101T000000Z
-DTSTART:20270104T145500Z
-DTEND:20270104T153000Z
+DTSTART:20270105T145500Z
+DTEND:20270105T153000Z
 SUMMARY:[주의] ISM Manufacturing PMI
-DESCRIPTION:ISM Manufacturing PMI | 등급 주의 | rule: 1st business day 
- 10:00 ET\n출처: https://www.ismworld.org/supply-management-news-and-repo
- rts/reports/rob-report-calendar/
+DESCRIPTION:ISM Manufacturing PMI | 등급 주의 | ISM official 2027 sched
+ ule (New Year adjustment)\; was rule-based 2027-01-04\n출처: https://www
+ .ismworld.org/supply-management-news-and-reports/reports/rob-report-calend
+ ar/
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/rob
  -report-calendar/
 END:VEVENT
@@ -834,16 +824,14 @@ DESCRIPTION:China RatingDog PMI | 등급 주의 | rule: 3rd CN business day
 URL:https://www.pmi.spglobal.com/Public/Release/ReleaseDates
 END:VEVENT
 BEGIN:VEVENT
-UID:362d90dab73b137336ed@goldforecastor
+UID:73a240129e1ea9974a9b@goldforecastor
 DTSTAMP:20261101T000000Z
-DTSTART:20270106T145500Z
-DTEND:20270106T153000Z
-SUMMARY:[주의] ISM Services PMI
-DESCRIPTION:ISM Services PMI | 등급 주의 | rule: 3rd business day 10:00
-  ET\n출처: https://www.ismworld.org/supply-management-news-and-reports/r
- eports/rob-report-calendar/
-URL:https://www.ismworld.org/supply-management-news-and-reports/reports/rob
- -report-calendar/
+DTSTART:20270106T131000Z
+DTEND:20270106T134500Z
+SUMMARY:[주의] ADP National Employment Report
+DESCRIPTION:ADP | 등급 주의 | ADP official schedule (checked 2026-12-29
+ )\; was rule-based 2026-12-30\n출처: https://mediacenter.adp.com/
+URL:https://mediacenter.adp.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:94cca0700a33bf4130a5@goldforecastor
@@ -854,6 +842,18 @@ SUMMARY:[주의] US Initial Jobless Claims (weekly)
 DESCRIPTION:US Initial Jobless Claims | 등급 주의 | rule Thu 08:30\n출
  처: https://www.dol.gov/ui/data.pdf
 URL:https://www.dol.gov/ui/data.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:6dee7424b1c91f1f3cb5@goldforecastor
+DTSTAMP:20261101T000000Z
+DTSTART:20270107T145500Z
+DTEND:20270107T153000Z
+SUMMARY:[주의] ISM Services PMI
+DESCRIPTION:ISM Services PMI | 등급 주의 | ISM official 2027 schedule (
+ New Year adjustment)\; was rule-based 2027-01-06\n출처: https://www.ismw
+ orld.org/supply-management-news-and-reports/reports/rob-report-calendar/
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/rob
+ -report-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:123c78fa434f927306be@goldforecastor
