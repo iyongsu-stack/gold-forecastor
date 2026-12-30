@@ -1,0 +1,38 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="manifest" href="/gold-forecastor/manifest.webmanifest"><link rel="icon" type="image/png" sizes="192x192" href="/gold-forecastor/icon-192.png"><link rel="apple-touch-icon" href="/gold-forecastor/icon-192.png"><meta name="theme-color" content="#0f1115"><title>이벤트 분석 — API crude inventories</title><style>
+a.zoom img{max-width:100%;border:1px solid #2a2f3a;border-radius:6px;margin:6px 0;cursor:zoom-in}
+html{background:#0f1115}body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;margin:0 auto;max-width:960px;padding:12px 16px;color:#e6e6e6;line-height:1.5;background:#0f1115}
+h1{font-size:1.4em;color:#f2f2f2}.note h2{font-size:1.55em;border-bottom:2px solid #c9a227;padding-bottom:4px;margin-top:1.8em}h2{border-bottom:2px solid #c9a227;padding-bottom:4px;color:#f2f2f2}h3,h4{color:#f2f2f2}
+table{border-collapse:collapse;width:100%;font-size:.88em;display:block;overflow-x:auto;margin:.6em 0}
+th,td{border:1px solid #333a45;padding:4px 6px;text-align:left;vertical-align:top;background:#161920}th{background:#2a2614;color:#f2c14e}
+tr.ban td{background:#3a1c1c;color:#ffd6d6}tr.warn td{background:#3a2a12;color:#ffe2b8}tr.ign td{background:#1a1c21;color:#8d8d8d}
+.muted{color:#8d8d8d;font-size:.9em}.note{border:1px solid #2a2f3a;padding:8px 12px;border-radius:6px;overflow-x:auto;background:#12151b}
+a{color:#8ab4f8}a:visited{color:#b39ddb}code{background:#1f2430;color:#f2c14e;padding:0 3px;border-radius:3px}pre{background:#1f2430;padding:8px;border-radius:6px;overflow-x:auto}
+blockquote{border-left:3px solid #444c5c;margin:.6em 0;padding:.2em .9em;color:#cfd3da}hr{border:0;border-top:1px solid #2a2f3a}strong{color:#fff}
+details.co{margin:1em 0;border:1px solid #2a2f3a;border-left:4px solid #666;border-radius:6px;background:#161920;overflow:hidden}
+details.co>summary{cursor:pointer;font-weight:700;list-style:none;padding:.5em .9em;background:rgba(255,255,255,.06);font-size:1.02em;line-height:1.4;color:#f2f2f2}
+details.co>:not(summary){margin-left:.9em;margin-right:.9em}
+details.co ul{margin:.5em 0 .5em 1.1em;padding-left:.4em}details.co li{margin:.3em 0}details.co li>ul{margin-top:.15em}
+details.co p{margin:.7em 0;line-height:1.65}details.co>p:first-of-type{margin-top:.7em}details.co>p:last-of-type,details.co>ul:last-of-type,details.co>table:last-of-type{margin-bottom:.8em}
+details.co>summary::before{content:'▸ ';color:#999}details.co[open]>summary::before{content:'▾ '}
+details.co-warning{border-left-color:#d9822b}details.co-warning>summary{background:rgba(217,130,43,.18)}
+details.co-danger{border-left-color:#e5533d}details.co-danger>summary{background:rgba(229,83,61,.18)}
+details.co-info{border-left-color:#3a7bd5}details.co-info>summary{background:rgba(58,123,213,.18)}
+details.co-tip,details.co-success{border-left-color:#3cab6e}details.co-tip>summary,details.co-success>summary{background:rgba(60,171,110,.18)}
+</style></head><body><p><a href="../calendar.html">← 캘린더</a> · <a href="index.html">이벤트 목록</a></p><div class="note"><h1>API crude inventories — 이벤트 프로필 (후보 가족, 2026-12-30)</h1>
+<details class="co co-tip" open><summary>📖 API(American Petroleum Institute, 미국석유협회) 원유재고 — 매주 화 16:30 ET, 금에는 영향 없음</summary><ul><li><strong>간단히</strong>: 업계 단체가 조사한 지난주 미국 원유 재고. 다음 날 나오는 EIA(U.S. Energy Information Administration, 미 에너지정보청) 공식치의 예고편.</li><li><strong>금값에 주는 영향</strong>: 실측 5분 중앙 <strong>1.7달러</strong>(0.038%), n=63. 발표 없는 같은 시각 평일 2.0달러(0.046%)보다 작음 → 무시.</li></ul></details>
+<blockquote>숫자는 <code>/Volumes/MyNas/Analysis/gold_events/candidates/API_crude_inventories_sim.md</code>·<code>_sim.csv</code>(GC(Gold futures, COMEX(Commodity Exchange Inc., 뉴욕상품거래소) 금 선물) 1분봉, 2026-12-30)·<code>US_1630_control_nonTue_sim.md</code>(대조)에서만 옴. 매매 조언 아님.</blockquote>
+<h2>1. 무엇·언제</h2>
+<ul><li><strong>Weekly Statistical Bulletin(WSB(Weekly Statistical Bulletin, 주간 통계 속보), 주간 통계 속보)</strong> — 원유·휘발유·항공유·등유·정제유·잔사유 재고·생산·수입. 유료 배포, 숫자는 언론 헤드라인으로 나온다(https://www.api.org/energy-insights/statistics/wsb).</li><li>시각: <strong>화 약 16:30 ET</strong>(겨울 06:30 KST 수 / 여름 05:30 KST 수) → <strong>미국 세션</strong>. 월요일 연방 공휴일이면 수요일(https://www.api.org/energy-insights/statistics/wsb). 성탄·신년 주는 바뀔 수 있음.</li><li>2027 공식 일정: https://www.api.org/-/media/Files/Publications/wsb_2027_schedule.pdf (2026-11-10 갱신).</li><li>과거 일시: <strong>규칙 생성</strong> 68행(2025-07-01~2026-10-13, 화 16:30, 월·화 연방 공휴일 주는 수). 2025·2026 일정표는 404 라 실제 발표일 개별 확인은 안 함(미확인). 시뮬 유효 n=63(봉 결측 제외).</li><li>분류 제안 <code>macro_us_energy</code> · 일정 신뢰도 2027 <code>high</code>(공식 표) / 과거 <code>mid</code>(규칙).</li></ul>
+<h2>2. 왜 금을 움직이나 (상세 <a href="../events/API crude inventories.html">01_메커니즘 조사</a>)</h2>
+<p>유가 → 기대인플레 → 실질금리의 2차 경로뿐이고, 주간 민간 추정치 한 번으로는 약하다.</p>
+<h2>3. 과거 영향 실측 (GC 1분봉 2025-07-29 ~ 2026-10-14, 시뮬 2026-12-30)</h2>
+<table><tr><th>실측 가족</th><th>n</th><th>1분 중앙/p90 (%)</th><th>5분 중앙/p90 (%)</th><th>15분 중앙/p90 (%)</th><th>30분 중앙/p90 (%)</th><th>진정 중앙/p90 (분)</th><th>거래량 ×(0~4분)</th><th>p99 초과 비율</th><th>제안 등급</th></tr><tr><td>API crude inventories (화 16:30 ET)</td><td>63</td><td>0.018 / 0.045</td><td><strong>0.038 / 0.102</strong></td><td>0.070 / 0.173</td><td>0.098 / 0.222</td><td>0 / 17</td><td>1.22</td><td>0.02</td><td><strong>무시</strong></td></tr><tr><td>2026-03-24 제외</td><td>62</td><td>—</td><td>0.038 / 0.099</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>무시</td></tr><tr><td>대조: 16:30 ET 월·수·목 비발표일</td><td>171</td><td>0.019 / 0.054</td><td>0.046 / 0.116</td><td>0.077 / 0.231</td><td>0.102 / 0.276</td><td>0 / 18</td><td>1.16</td><td>0.02</td><td>—</td></tr></table>
+<ul><li>달러: 5분 중앙 <strong>1.7</strong> / p90 <strong>4.7</strong> · 1분 0.8/2.0 · 15분 3.0/8.4 · 30분 4.2/9.5. 대조 5분 2.0/5.5.</li><li>17:00 ET 일일 휴장 때문에 60분 창은 30분과 같다.</li><li><strong>이상치</strong>: 2026-03-24 16:30 5분 10.5달러·거래량 7.3배. 그날 장 마감 뒤 이란 휴전안(15개항) 보도로 금 급등(Investing.com https://uk.investing.com/news/commodities-news/gold-prices-fall-for-10th-straight-session-as-iran-denies-us-talks-4573288 ), 1분봉도 16:25 부터 이미 흔들림 → <strong>분리 불가</strong>.</li><li>놀람 분석: (미확인 — 컨센 이력 수집 안 함. 순증분이 없어 후순위).</li></ul>
+<h2>4. 차단 창 제안</h2>
+<ul><li><strong>무시</strong> → 차단 창 없음.</li></ul>
+<h2>5. 다음 발생</h2>
+<ul><li><strong>2027-01-05(화) 16:30 ET / 01-06(수) 06:30 KST</strong> — <a href="../events/API crude inventories/2027-01-05.html">2027-01-05</a>.</li><li>이후 2027-01-12, <strong>01-20(수)</strong>, 01-26 (https://www.api.org/-/media/Files/Publications/wsb_2027_schedule.pdf).</li></ul>
+<h2>6. 조사 과제</h2>
+<ul><li>2025·2026 실제 발표일 보관본 확인.</li><li>1분봉 확장 뒤 2026-10-20~ 발생분 재시뮬.</li></ul>
+<h2>7. 사람 메모</h2>
+<ul><li>(봇, 2026-12-30) 신규 가족 run 생성. 처음 본 날 2026-12-29(TipRanks 달력).</li></ul></div></body></html>
