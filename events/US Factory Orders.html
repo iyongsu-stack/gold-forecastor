@@ -1,0 +1,40 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="manifest" href="/gold-forecastor/manifest.webmanifest"><link rel="icon" type="image/png" sizes="192x192" href="/gold-forecastor/icon-192.png"><link rel="apple-touch-icon" href="/gold-forecastor/icon-192.png"><meta name="theme-color" content="#0f1115"><title>이벤트 분석 — US Factory Orders</title><style>
+a.zoom img{max-width:100%;border:1px solid #2a2f3a;border-radius:6px;margin:6px 0;cursor:zoom-in}
+html{background:#0f1115}body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;margin:0 auto;max-width:960px;padding:12px 16px;color:#e6e6e6;line-height:1.5;background:#0f1115}
+h1{font-size:1.4em;color:#f2f2f2}.note h2{font-size:1.55em;border-bottom:2px solid #c9a227;padding-bottom:4px;margin-top:1.8em}h2{border-bottom:2px solid #c9a227;padding-bottom:4px;color:#f2f2f2}h3,h4{color:#f2f2f2}
+table{border-collapse:collapse;width:100%;font-size:.88em;display:block;overflow-x:auto;margin:.6em 0}
+th,td{border:1px solid #333a45;padding:4px 6px;text-align:left;vertical-align:top;background:#161920}th{background:#2a2614;color:#f2c14e}
+tr.ban td{background:#3a1c1c;color:#ffd6d6}tr.warn td{background:#3a2a12;color:#ffe2b8}tr.ign td{background:#1a1c21;color:#8d8d8d}
+.muted{color:#8d8d8d;font-size:.9em}.note{border:1px solid #2a2f3a;padding:8px 12px;border-radius:6px;overflow-x:auto;background:#12151b}
+a{color:#8ab4f8}a:visited{color:#b39ddb}code{background:#1f2430;color:#f2c14e;padding:0 3px;border-radius:3px}pre{background:#1f2430;padding:8px;border-radius:6px;overflow-x:auto}
+blockquote{border-left:3px solid #444c5c;margin:.6em 0;padding:.2em .9em;color:#cfd3da}hr{border:0;border-top:1px solid #2a2f3a}strong{color:#fff}
+details.co{margin:1em 0;border:1px solid #2a2f3a;border-left:4px solid #666;border-radius:6px;background:#161920;overflow:hidden}
+details.co>summary{cursor:pointer;font-weight:700;list-style:none;padding:.5em .9em;background:rgba(255,255,255,.06);font-size:1.02em;line-height:1.4;color:#f2f2f2}
+details.co>:not(summary){margin-left:.9em;margin-right:.9em}
+details.co ul{margin:.5em 0 .5em 1.1em;padding-left:.4em}details.co li{margin:.3em 0}details.co li>ul{margin-top:.15em}
+details.co p{margin:.7em 0;line-height:1.65}details.co>p:first-of-type{margin-top:.7em}details.co>p:last-of-type,details.co>ul:last-of-type,details.co>table:last-of-type{margin-bottom:.8em}
+details.co>summary::before{content:'▸ ';color:#999}details.co[open]>summary::before{content:'▾ '}
+details.co-warning{border-left-color:#d9822b}details.co-warning>summary{background:rgba(217,130,43,.18)}
+details.co-danger{border-left-color:#e5533d}details.co-danger>summary{background:rgba(229,83,61,.18)}
+details.co-info{border-left-color:#3a7bd5}details.co-info>summary{background:rgba(58,123,213,.18)}
+details.co-tip,details.co-success{border-left-color:#3cab6e}details.co-tip>summary,details.co-success>summary{background:rgba(60,171,110,.18)}
+</style></head><body><p><a href="../calendar.html">← 캘린더</a> · <a href="index.html">이벤트 목록</a></p><div class="note"><h1>US Factory Orders — 이벤트 프로필 (후보 가족, 2026-12-31)</h1>
+<details class="co co-tip" open><summary>📖 US Factory Orders(미국 공장주문) 쉽게 — 10:00 ET 발표, 같은 시각 평일과 거의 같은 움직임</summary><ul><li><strong>간단히</strong>: 미국 인구조사국(Census)이 매월 초에 내는 제조업체 신규주문. 약 1주 전에 나온 내구재 주문의 수정치에 비내구재를 더한 것이라 새 정보가 적습니다.</li><li><strong>금값에 주는 영향</strong>: 5분 중앙 7.4달러(0.174%) — 다른 지표가 없는 평일 10:00 ET 의 6.9달러(0.155%)와 거의 같습니다. <strong>무시(제안)</strong>.</li></ul></details>
+<blockquote>숫자 출처: <code>/Volumes/MyNas/Analysis/gold_events/candidates/US_Factory_Orders_sim.md</code>·<code>.csv</code>, <code>US_Factory_Orders_clean_sim.md</code>, <code>US_1000_control_noMacro_sim.md</code>, <code>surprise/US Factory Orders_surprise.md</code>. 매매 조언 아님.</blockquote>
+<h2>1. 무엇·언제</h2>
+<ul><li>Census &quot;Full Report — Manufacturers&#x27; Shipments, Inventories and Orders&quot;. 매월 초 <strong>10:00 ET</strong> = 다음 날 00:00 KST(겨울)·23:00 KST(서머타임) → 미국 세션.</li><li>일정 1차 출처: https://www.census.gov/economic-indicators/calendar-listview-2026.html (2025 판 포함). 컨센 이력: https://www.investing.com/economic-calendar/factory-orders-100</li><li>표본: <code>candidates/US_Factory_Orders_dates.csv</code> 17건(2025-08-04~2026-12-03), 1분봉 범위 안 15건.</li><li>다음: <strong>2027-01-07(목) 10:00 ET / 01-08 00:00 KST</strong> (11월분, Investing 이력표; 컨센 (미확인), 이전 1.0%).</li></ul>
+<h2>2. 왜 금을 움직이나</h2>
+<p>상회 → 제조업 수요 견조 → 연준 긴축 기대·실질금리·달러↑ → 금↓ (이론). 내구재가 먼저 나와 놀람이 작은 지표. 상세 <a href="../events/US Factory Orders.html">01_메커니즘 조사</a>.</p>
+<h2>3. 과거 영향 실측 (GC 1분봉, 시뮬 2026-12-31)</h2>
+<table><tr><th>표본</th><th>n</th><th>1분 중앙/p90 (%)</th><th>5분 중앙/p90 (%)</th><th>15분 중앙/p90 (%)</th><th>60분 중앙/p90 (%)</th><th>진정 중앙/p90 (분)</th><th>판정</th></tr><tr><td>전체</td><td>15</td><td>0.079 / 0.181</td><td><strong>0.174 / 0.245</strong></td><td>0.234 / 0.380</td><td>0.382 / 0.738</td><td>0 / 31</td><td>기계 판정 주의 → <strong>무시 제안</strong></td></tr><tr><td>2026-01-29 제외</td><td>14</td><td>0.076 / 0.120</td><td>0.167 / 0.222</td><td>0.231 / 0.332</td><td>0.346 / 0.520</td><td>0 / 31</td><td>무시</td></tr><tr><td>다른 10:00 지표 없는 날</td><td>10</td><td>0.062 / 0.228</td><td>0.213 / 0.341</td><td>0.269 / 0.547</td><td>0.402 / 1.489</td><td>25 / 30</td><td>—</td></tr><tr><td>위에서 01-29 도 제외</td><td>9</td><td>0.052 / 0.122</td><td>0.212 / 0.230</td><td>0.257 / 0.314</td><td>0.382 / 0.607</td><td>25 / 30</td><td>—</td></tr><tr><td>대조: 지표 없는 평일 10:00 ET</td><td>206</td><td>0.081 / 0.175</td><td>0.155 / 0.317</td><td>0.235 / 0.500</td><td>0.417 / 0.962</td><td>0 / 30</td><td>기계 기준상 이것도 &#x27;주의&#x27;</td></tr></table>
+<ul><li>달러(5분 중앙/p90): 전체 7.4 / 11.6 · 01-29 제외 7.3 / 10.6 · 대조 6.9 / 14.7. 15분: 전체 11.4 / 18.1 · 대조 10.6 / 22.5.</li><li><strong>무시 제안 이유</strong>: 전체 5분 중앙은 대조보다 0.019%p 높을 뿐이고 p90 은 오히려 낮음. 단독일 n=9 의 중앙(0.212%)은 대조보다 0.057%p 높지만 p90 0.230% &lt; 대조 0.317%, 표본도 작음.</li><li><strong>이상치</strong> 2026-01-29: 5분 60.3달러(1.07%)·15분 134.4달러. 같은 시각 금이 사상 최고가에서 급락(https://www.mining.com/gold-price-pulls-back-after-surge-towards-5600/ · https://www.cnbc.com/2026/01/29/gold-nears-5600-as-safe-haven-rush-intensifies-silver-blazes-past-120.html — 차익실현·기술주 급락) → <strong>분리 불가</strong>.</li></ul>
+<h3>놀람(실제−컨센) — <code>surprise/US Factory Orders_surprise.md</code> (반응 매칭 15건, 컨센 있는 14건)</h3>
+<ul><li>|놀람| vs 5분 Spearman ρ = <strong>−0.05</strong>, vs 15분 0.05 → 놀람 크기가 반응을 설명하지 못함.</li><li>부호 일치율 0.70 (n=10; 상방→금↓). 상방 n=7 5분 순방향 중앙 −0.08%, 하방 n=3 −0.07% (하방인데도 하락 — 방향 근거로 쓰지 않음).</li><li>통계 문턱 |놀람| ≥0.30%p (참고만).</li></ul>
+<h2>4. 차단 창 제안</h2>
+<ul><li>없음(무시). 예측 노트에는 반응 확인 시각 10:00~10:05 ET 만.</li></ul>
+<h2>5. 다음 발생</h2>
+<ul><li>2027-01-07 10:00 ET — <a href="../events/US Factory Orders/2027-01-07.html">2027-01-07</a>.</li></ul>
+<h2>6. 조사 과제</h2>
+<ul><li>1분봉을 2026-10-14 뒤로 늘리면 11-03·12-03 편입 재시뮬(n 17), 01-07 추가.</li><li>2027 연간 일정(Census) 공개 확인.</li></ul>
+<h2>7. 사람 메모</h2>
+<ul><li>(봇, 2026-12-31) 신규 가족 run 생성. 처음 본 날 2026-12-03.</li></ul></div></body></html>
