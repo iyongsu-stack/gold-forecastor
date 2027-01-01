@@ -1,0 +1,38 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="manifest" href="/gold-forecastor/manifest.webmanifest"><link rel="icon" type="image/png" sizes="192x192" href="/gold-forecastor/icon-192.png"><link rel="apple-touch-icon" href="/gold-forecastor/icon-192.png"><meta name="theme-color" content="#0f1115"><title>이벤트 분석 — EZ retail sales</title><style>
+a.zoom img{max-width:100%;border:1px solid #2a2f3a;border-radius:6px;margin:6px 0;cursor:zoom-in}
+html{background:#0f1115}body{font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;margin:0 auto;max-width:960px;padding:12px 16px;color:#e6e6e6;line-height:1.5;background:#0f1115}
+h1{font-size:1.4em;color:#f2f2f2}.note h2{font-size:1.55em;border-bottom:2px solid #c9a227;padding-bottom:4px;margin-top:1.8em}h2{border-bottom:2px solid #c9a227;padding-bottom:4px;color:#f2f2f2}h3,h4{color:#f2f2f2}
+table{border-collapse:collapse;width:100%;font-size:.88em;display:block;overflow-x:auto;margin:.6em 0}
+th,td{border:1px solid #333a45;padding:4px 6px;text-align:left;vertical-align:top;background:#161920}th{background:#2a2614;color:#f2c14e}
+tr.ban td{background:#3a1c1c;color:#ffd6d6}tr.warn td{background:#3a2a12;color:#ffe2b8}tr.ign td{background:#1a1c21;color:#8d8d8d}
+.muted{color:#8d8d8d;font-size:.9em}.note{border:1px solid #2a2f3a;padding:8px 12px;border-radius:6px;overflow-x:auto;background:#12151b}
+a{color:#8ab4f8}a:visited{color:#b39ddb}code{background:#1f2430;color:#f2c14e;padding:0 3px;border-radius:3px}pre{background:#1f2430;padding:8px;border-radius:6px;overflow-x:auto}
+blockquote{border-left:3px solid #444c5c;margin:.6em 0;padding:.2em .9em;color:#cfd3da}hr{border:0;border-top:1px solid #2a2f3a}strong{color:#fff}
+details.co{margin:1em 0;border:1px solid #2a2f3a;border-left:4px solid #666;border-radius:6px;background:#161920;overflow:hidden}
+details.co>summary{cursor:pointer;font-weight:700;list-style:none;padding:.5em .9em;background:rgba(255,255,255,.06);font-size:1.02em;line-height:1.4;color:#f2f2f2}
+details.co>:not(summary){margin-left:.9em;margin-right:.9em}
+details.co ul{margin:.5em 0 .5em 1.1em;padding-left:.4em}details.co li{margin:.3em 0}details.co li>ul{margin-top:.15em}
+details.co p{margin:.7em 0;line-height:1.65}details.co>p:first-of-type{margin-top:.7em}details.co>p:last-of-type,details.co>ul:last-of-type,details.co>table:last-of-type{margin-bottom:.8em}
+details.co>summary::before{content:'▸ ';color:#999}details.co[open]>summary::before{content:'▾ '}
+details.co-warning{border-left-color:#d9822b}details.co-warning>summary{background:rgba(217,130,43,.18)}
+details.co-danger{border-left-color:#e5533d}details.co-danger>summary{background:rgba(229,83,61,.18)}
+details.co-info{border-left-color:#3a7bd5}details.co-info>summary{background:rgba(58,123,213,.18)}
+details.co-tip,details.co-success{border-left-color:#3cab6e}details.co-tip>summary,details.co-success>summary{background:rgba(60,171,110,.18)}
+</style></head><body><p><a href="../calendar.html">← 캘린더</a> · <a href="index.html">이벤트 목록</a></p><div class="note"><h1>EZ retail sales — 이벤트 프로필 (후보 가족, 2027-01-01)</h1>
+<details class="co co-tip" open><summary>📖 EZ(Eurozone, 유로존) retail sales(유로존 소매판매) 쉽게 — 05:00 ET 발표, 평일 같은 시각과 거의 같은 움직임</summary><ul><li><strong>간단히</strong>: EU 통계청(Eurostat)이 매월 초에 내는 두 달 전 소매 판매량의 전월비.</li><li><strong>금값에 주는 영향</strong>: 5분 중앙 3.3달러(0.087%), 비이벤트 평일 05:00 ET 는 3.4달러(0.074%). <strong>무시(제안)</strong>.</li></ul></details>
+<blockquote>숫자 출처: <code>/Volumes/MyNas/Analysis/gold_events/candidates/EZ_retail_sales_sim.md</code>·<code>.csv</code>, <code>EZ_0500_control_sim.csv</code>, <code>surprise/EZ retail sales_surprise.md</code>. 매매 조언 아님.</blockquote>
+<h2>1. 무엇·언제</h2>
+<ul><li>Eurostat &quot;Retail trade volume&quot; 전월비. <strong>05:00 ET = 19:00 KST(겨울)·18:00 KST(서머타임)</strong> → 유럽 세션.</li><li>일정 1차 출처(Eurostat STS(Short-Term Business Statistics, 단기 기업통계) 공개 일정표): https://ec.europa.eu/eurostat/documents/d/short-term-business-statistics/sts_release_calendar_02_12_2026</li><li>일시·컨센 이력: https://www.investing.com/economic-calendar/retail-sales-255</li><li>표본: <code>candidates/EZ_retail_sales_dates.csv</code> 18건(2025-07-07~2026-12-04), 1분봉 범위 안 15건.</li><li>다음: <strong>2027-01-08(금) 05:00 ET / 19:00 KST</strong>(11월분). 같은 날 08:30 ET 미 고용보고서(NFP(Nonfarm Payrolls, 비농업 고용자 수)). 그 뒤 02-05 · 03-05 · 04-06 (같은 일정표).</li></ul>
+<h2>2. 왜 금을 움직이나</h2>
+<p>이론: 상회 → 유로↑·달러↓ → 금↑. 두 단계를 거치는 약한 경로이고 실측에서도 확인되지 않음. 상세 <a href="../events/EZ retail sales.html">01_메커니즘 조사</a>.</p>
+<h2>3. 과거 영향 실측 (GC 1분봉, 시뮬 2027-01-01)</h2>
+<table><tr><th>표본</th><th>n</th><th>1분 중앙/p90 (%)</th><th>5분 중앙/p90 (%)</th><th>15분 중앙/p90 (%)</th><th>60분 중앙/p90 (%)</th><th>진정 중앙/p90 (분)</th><th>판정</th></tr><tr><td>전체</td><td>15</td><td>0.031 / 0.092</td><td><strong>0.087 / 0.211</strong></td><td>0.123 / 0.247</td><td>0.188 / 0.358</td><td>0 / 18</td><td><strong>무시 제안</strong></td></tr><tr><td>2026-02-05 제외</td><td>14</td><td>0.031 / 0.058</td><td>0.075 / 0.168</td><td>0.123 / 0.193</td><td>0.176 / 0.317</td><td>0 / 18</td><td>무시</td></tr><tr><td>대조: 발표 없는 평일 05:00 ET</td><td>283</td><td>0.033 / 0.080</td><td>0.074 / 0.160</td><td>0.116 / 0.252</td><td>0.212 / 0.446</td><td>0 / 32</td><td>무시</td></tr></table>
+<ul><li>달러(5분 중앙/p90): 전체 3.3 / 10.8 · 02-05 제외 3.0 / 8.0 · 대조 3.4 / 7.1. 15분: 전체 5.3 / 12.6 · 대조 5.1 / 11.5.</li><li>p99 초과 0%, 발표 직후 5분 거래량 배수 1.45(대조 1.18).</li><li>대조군 제외일: 이 가족 발표일과 EZ HICP(Harmonised Index of Consumer Prices, 유럽 통일 소비자물가지수) flash 날짜 파일의 날.</li><li><strong>이상치</strong> 2026-02-05: 5분 0.240%·15분 0.382%. 그날 아시아에서 은·금이 급락했고 유럽 오전까지 이어짐(https://investinglive.com/news/investinglive-european-markets-wrap-gold-silver-falter-pound-slips-on-dovish-boe-hold-20260205/) → <strong>분리 불가</strong>.</li></ul>
+<h2>4. 차단 창 제안</h2>
+<ul><li>없음(무시). 예측 노트에는 반응 확인 시각 05:00~05:05 ET 만.</li></ul>
+<h2>5. 다음 발생</h2>
+<ul><li>2027-01-08 05:00 ET — <a href="../events/EZ retail sales/2027-01-08.html">2027-01-08</a>.</li></ul>
+<h2>6. 조사 과제</h2>
+<ul><li>1분봉을 2026-10-14 뒤로 늘리면 11-06·12-04·01-08 편입 재시뮬(n 18).</li><li>큰 놀람(−0.4%p)인 2026-03-05(5분 0.227%)의 다른 재료 확인 (미확인).</li></ul>
+<h2>7. 사람 메모</h2>
+<ul><li>(봇, 2027-01-01) 신규 가족 run 생성. 처음 본 날 2026-12-04.</li></ul></div></body></html>
