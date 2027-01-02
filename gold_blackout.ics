@@ -123,6 +123,17 @@ DESCRIPTION:US Employment Situation | 등급 금지 | \n출처: https://www
 URL:https://www.bls.gov/schedule/2026/home.htm
 END:VEVENT
 BEGIN:VEVENT
+UID:48e3c37aa1cf77803200@goldforecastor
+DTSTAMP:20261101T000000Z
+DTSTART:20261106T145500Z
+DTEND:20261106T153000Z
+SUMMARY:[주의] UMich Consumer Sentiment prelim (+inflation expectations)
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/release-da
+ tes.php
+URL:https://data.sca.isr.umich.edu/release-dates.php
+END:VEVENT
+BEGIN:VEVENT
 UID:3c993bf5bd0c001a4902@goldforecastor
 DTSTAMP:20261101T000000Z
 DTSTART:20261108T230000Z
@@ -195,17 +206,6 @@ DESCRIPTION:US PPI | 등급 금지 | \n출처: https://www.bls.gov/schedule
 URL:https://www.bls.gov/schedule/2026/home.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:91f9ef4e6a8a88a34fee@goldforecastor
-DTSTAMP:20261101T000000Z
-DTSTART:20261113T145500Z
-DTEND:20261113T153000Z
-SUMMARY:[주의] UMich Consumer Sentiment prelim (+inflation expectations)
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2nd Friday approx (U
- Mich publishes own schedule\; shifts occur)\n출처: https://www.sca.isr.u
- mich.edu/
-URL:https://www.sca.isr.umich.edu/
-END:VEVENT
-BEGIN:VEVENT
 UID:d0d7666a5d3339e05679@goldforecastor
 DTSTAMP:20261101T000000Z
 DTSTART:20261115T230000Z
@@ -264,6 +264,17 @@ SUMMARY:[주의] PBoC Loan Prime Rate (1y/5y)
 DESCRIPTION:PBoC LPR | 등급 주의 | rule: 20th\, next CN business day if
   holiday\; 09:00 Beijing\n출처: http://www.pbc.gov.cn/
 URL:http://www.pbc.gov.cn/
+END:VEVENT
+BEGIN:VEVENT
+UID:38d18b38dc15fd89e786@goldforecastor
+DTSTAMP:20261101T000000Z
+DTSTART:20261120T145500Z
+DTEND:20261120T153000Z
+SUMMARY:[주의] UMich Consumer Sentiment final
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/release-da
+ tes.php
+URL:https://data.sca.isr.umich.edu/release-dates.php
 END:VEVENT
 BEGIN:VEVENT
 UID:b2a3705f6892849702d8@goldforecastor
@@ -336,20 +347,10 @@ DTSTART:20261126T050000Z
 DTEND:20261127T045900Z
 SUMMARY:[주의] CME Globex metals early halt (no settlement\; US cash clos
  ed): Thanksgiving
-DESCRIPTION:CME early halt/holiday | 등급 주의 | halt/close time = ET a
- pprox (12:30/12:45 CT)\; verify CME holiday notice\n출처: https://www.cm
- egroup.com/trading-hours.html#holidays
-URL:https://www.cmegroup.com/trading-hours.html#holidays
-END:VEVENT
-BEGIN:VEVENT
-UID:f79200d2a65173b3319a@goldforecastor
-DTSTAMP:20261101T000000Z
-DTSTART:20261127T145500Z
-DTEND:20261127T153000Z
-SUMMARY:[주의] UMich Consumer Sentiment final
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2 weeks after prelim
-  approx\n출처: https://www.sca.isr.umich.edu/
-URL:https://www.sca.isr.umich.edu/
+DESCRIPTION:CME early halt/holiday | 등급 주의 | CME official GC hours 
+ (checked 2027-01-02): 13:30 CT = 14:30 ET\n출처: https://www.cmegroup.co
+ m/trading-hours.html
+URL:https://www.cmegroup.com/trading-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:e0bec337865b85876d60@goldforecastor
@@ -357,10 +358,10 @@ DTSTAMP:20261101T000000Z
 DTSTART:20261127T050000Z
 DTEND:20261128T045900Z
 SUMMARY:[주의] CME Globex metals early close: Day after Thanksgiving
-DESCRIPTION:CME early halt/holiday | 등급 주의 | halt/close time = ET a
- pprox (12:30/12:45 CT)\; verify CME holiday notice\n출처: https://www.cm
- egroup.com/trading-hours.html#holidays
-URL:https://www.cmegroup.com/trading-hours.html#holidays
+DESCRIPTION:CME early halt/holiday | 등급 주의 | CME official GC hours 
+ (checked 2027-01-02): 13:45 CT = 14:45 ET\n출처: https://www.cmegroup.co
+ m/trading-hours.html
+URL:https://www.cmegroup.com/trading-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:583c9e96e11d2b3f157e@goldforecastor
@@ -460,6 +461,17 @@ DESCRIPTION:US Employment Situation | 등급 금지 | \n출처: https://www
 URL:https://www.bls.gov/schedule/2026/home.htm
 END:VEVENT
 BEGIN:VEVENT
+UID:e666d871a21ba3f0a6e8@goldforecastor
+DTSTAMP:20261101T000000Z
+DTSTART:20261204T145500Z
+DTEND:20261204T153000Z
+SUMMARY:[주의] UMich Consumer Sentiment prelim (+inflation expectations)
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/release-da
+ tes.php
+URL:https://data.sca.isr.umich.edu/release-dates.php
+END:VEVENT
+BEGIN:VEVENT
 UID:39177300b2facd3a4641@goldforecastor
 DTSTAMP:20261101T000000Z
 DTSTART:20261206T230000Z
@@ -519,17 +531,6 @@ SUMMARY:[주의] US Initial Jobless Claims (weekly)
 DESCRIPTION:US Initial Jobless Claims | 등급 주의 | rule Thu 08:30\n출
  처: https://www.dol.gov/ui/data.pdf
 URL:https://www.dol.gov/ui/data.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:5b500d1d561cf32e9fa2@goldforecastor
-DTSTAMP:20261101T000000Z
-DTSTART:20261211T145500Z
-DTEND:20261211T153000Z
-SUMMARY:[주의] UMich Consumer Sentiment prelim (+inflation expectations)
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2nd Friday approx (U
- Mich publishes own schedule\; shifts occur)\n출처: https://www.sca.isr.u
- mich.edu/
-URL:https://www.sca.isr.umich.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:4e781ebc54c2a0e573c9@goldforecastor
@@ -600,6 +601,17 @@ SUMMARY:[주의] ECB press conference
 DESCRIPTION:ECB press conference | 등급 주의 | \n출처: https://www.ec
  b.europa.eu/press/calendars/mgcgc/html/index.en.html
 URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
+END:VEVENT
+BEGIN:VEVENT
+UID:42b32ca7157a50441cac@goldforecastor
+DTSTAMP:20261101T000000Z
+DTSTART:20261218T145500Z
+DTEND:20261218T153000Z
+SUMMARY:[주의] UMich Consumer Sentiment final
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/release-da
+ tes.php
+URL:https://data.sca.isr.umich.edu/release-dates.php
 END:VEVENT
 BEGIN:VEVENT
 UID:e4bd4f7bb4962ea981bc@goldforecastor
@@ -696,16 +708,6 @@ DESCRIPTION:CME early halt/holiday | 등급 주의 | halt/close time = ET a
  pprox (12:30/12:45 CT)\; verify CME holiday notice\n출처: https://www.cm
  egroup.com/trading-hours.html#holidays
 URL:https://www.cmegroup.com/trading-hours.html#holidays
-END:VEVENT
-BEGIN:VEVENT
-UID:1e8a3e00af52864338ac@goldforecastor
-DTSTAMP:20261101T000000Z
-DTSTART:20261225T145500Z
-DTEND:20261225T153000Z
-SUMMARY:[주의] UMich Consumer Sentiment final
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2 weeks after prelim
-  approx\n출처: https://www.sca.isr.umich.edu/
-URL:https://www.sca.isr.umich.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:6e7a1783d1b7e9794260@goldforecastor
@@ -871,10 +873,10 @@ DTSTAMP:20261101T000000Z
 DTSTART:20270108T145500Z
 DTEND:20270108T153000Z
 SUMMARY:[주의] UMich Consumer Sentiment prelim (+inflation expectations)
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2nd Friday approx (U
- Mich publishes own schedule\; shifts occur)\n출처: https://www.sca.isr.u
- mich.edu/
-URL:https://www.sca.isr.umich.edu/
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/fetchdoc.p
+ hp?docid=81621
+URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 END:VEVENT
 BEGIN:VEVENT
 UID:a1cad3bcd9e84b01079a@goldforecastor
@@ -963,10 +965,10 @@ DTSTART:20270118T050000Z
 DTEND:20270119T045900Z
 SUMMARY:[주의] CME Globex metals early halt (no settlement\; US cash clos
  ed): MLK Day
-DESCRIPTION:CME early halt/holiday | 등급 주의 | halt/close time = ET a
- pprox (12:30/12:45 CT)\; verify CME holiday notice\n출처: https://www.cm
- egroup.com/trading-hours.html#holidays
-URL:https://www.cmegroup.com/trading-hours.html#holidays
+DESCRIPTION:CME early halt/holiday | 등급 주의 | CME official GC hours 
+ (checked 2027-01-02): 13:30 CT = 14:30 ET\n출처: https://www.cmegroup.co
+ m/trading-hours.html
+URL:https://www.cmegroup.com/trading-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:70931bd6f73742ddb096@goldforecastor
@@ -994,9 +996,10 @@ DTSTAMP:20261101T000000Z
 DTSTART:20270122T145500Z
 DTEND:20270122T153000Z
 SUMMARY:[주의] UMich Consumer Sentiment final
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2 weeks after prelim
-  approx\n출처: https://www.sca.isr.umich.edu/
-URL:https://www.sca.isr.umich.edu/
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/fetchdoc.p
+ hp?docid=81621
+URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 END:VEVENT
 BEGIN:VEVENT
 UID:6ed30b944322a468e593@goldforecastor
@@ -1362,10 +1365,10 @@ DTSTAMP:20261101T000000Z
 DTSTART:20270212T145500Z
 DTEND:20270212T153000Z
 SUMMARY:[주의] UMich Consumer Sentiment prelim (+inflation expectations)
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2nd Friday approx (U
- Mich publishes own schedule\; shifts occur)\n출처: https://www.sca.isr.u
- mich.edu/
-URL:https://www.sca.isr.umich.edu/
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/fetchdoc.p
+ hp?docid=81621
+URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 END:VEVENT
 BEGIN:VEVENT
 UID:32e6cc1287c22d18cb7d@goldforecastor
@@ -1384,10 +1387,10 @@ DTSTART:20270215T050000Z
 DTEND:20270216T045900Z
 SUMMARY:[주의] CME Globex metals early halt (no settlement\; US cash clos
  ed): Presidents Day
-DESCRIPTION:CME early halt/holiday | 등급 주의 | halt/close time = ET a
- pprox (12:30/12:45 CT)\; verify CME holiday notice\n출처: https://www.cm
- egroup.com/trading-hours.html#holidays
-URL:https://www.cmegroup.com/trading-hours.html#holidays
+DESCRIPTION:CME early halt/holiday | 등급 주의 | CME official GC hours 
+ (checked 2027-01-02): 13:30 CT = 14:30 ET\n출처: https://www.cmegroup.co
+ m/trading-hours.html
+URL:https://www.cmegroup.com/trading-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:8719394417c7a2b707a6@goldforecastor
@@ -1519,9 +1522,10 @@ DTSTAMP:20261101T000000Z
 DTSTART:20270226T145500Z
 DTEND:20270226T153000Z
 SUMMARY:[주의] UMich Consumer Sentiment final
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2 weeks after prelim
-  approx\n출처: https://www.sca.isr.umich.edu/
-URL:https://www.sca.isr.umich.edu/
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/fetchdoc.p
+ hp?docid=81621
+URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 END:VEVENT
 BEGIN:VEVENT
 UID:48845b72eb788de35bb0@goldforecastor
@@ -1697,10 +1701,10 @@ DTSTAMP:20261101T000000Z
 DTSTART:20270312T145500Z
 DTEND:20270312T153000Z
 SUMMARY:[주의] UMich Consumer Sentiment prelim (+inflation expectations)
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2nd Friday approx (U
- Mich publishes own schedule\; shifts occur)\n출처: https://www.sca.isr.u
- mich.edu/
-URL:https://www.sca.isr.umich.edu/
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/fetchdoc.p
+ hp?docid=81621
+URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 END:VEVENT
 BEGIN:VEVENT
 UID:d4fc1502b6e52a5961b6@goldforecastor
@@ -2003,6 +2007,17 @@ DESCRIPTION:US Initial Jobless Claims | 등급 주의 | rule Thu 08:30\n출
 URL:https://www.dol.gov/ui/data.pdf
 END:VEVENT
 BEGIN:VEVENT
+UID:5d0312ef5d42bb90a845@goldforecastor
+DTSTAMP:20261101T000000Z
+DTSTART:20270325T135500Z
+DTEND:20270325T143000Z
+SUMMARY:[주의] UMich Consumer Sentiment final
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/fetchdoc.p
+ hp?docid=81621
+URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
+END:VEVENT
+BEGIN:VEVENT
 UID:ad6e176ce5ad4f89f3ff@goldforecastor
 DTSTAMP:20261101T000000Z
 DTSTART:20270325T145500Z
@@ -2033,16 +2048,6 @@ DESCRIPTION:DST-mismatch week | 등급 주의 | 2026-11-01 US DST ends\; 20
  27-03-14 US DST begins: 2-week offset window\; 2027-03-28 UK DST begins\; 
  2027-10-31 UK DST ends\; 2027-11-07 US DST ends: 1-week offset window\n출
  처: zoneinfo (Europe/London vs America/New_York)
-END:VEVENT
-BEGIN:VEVENT
-UID:05a33d6c25eb8b0946cc@goldforecastor
-DTSTAMP:20261101T000000Z
-DTSTART:20270326T135500Z
-DTEND:20270326T143000Z
-SUMMARY:[주의] UMich Consumer Sentiment final
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2 weeks after prelim
-  approx\n출처: https://www.sca.isr.umich.edu/
-URL:https://www.sca.isr.umich.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:b6dbbdb023c942ac5492@goldforecastor
@@ -2221,10 +2226,10 @@ DTSTAMP:20261101T000000Z
 DTSTART:20270409T135500Z
 DTEND:20270409T143000Z
 SUMMARY:[주의] UMich Consumer Sentiment prelim (+inflation expectations)
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2nd Friday approx (U
- Mich publishes own schedule\; shifts occur)\n출처: https://www.sca.isr.u
- mich.edu/
-URL:https://www.sca.isr.umich.edu/
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/fetchdoc.p
+ hp?docid=81621
+URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 END:VEVENT
 BEGIN:VEVENT
 UID:e32a6f781111eef95195@goldforecastor
@@ -2332,9 +2337,10 @@ DTSTAMP:20261101T000000Z
 DTSTART:20270423T135500Z
 DTEND:20270423T143000Z
 SUMMARY:[주의] UMich Consumer Sentiment final
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2 weeks after prelim
-  approx\n출처: https://www.sca.isr.umich.edu/
-URL:https://www.sca.isr.umich.edu/
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/fetchdoc.p
+ hp?docid=81621
+URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 END:VEVENT
 BEGIN:VEVENT
 UID:4d651e5beaf9a362e436@goldforecastor
@@ -2595,6 +2601,17 @@ DESCRIPTION:US Employment Situation | 등급 금지 | \n출처: https://www
 URL:https://www.bls.gov/schedule/2027/home.htm
 END:VEVENT
 BEGIN:VEVENT
+UID:5c838bc9d1e575a35a32@goldforecastor
+DTSTAMP:20261101T000000Z
+DTSTART:20270507T135500Z
+DTEND:20270507T143000Z
+SUMMARY:[주의] UMich Consumer Sentiment prelim (+inflation expectations)
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/fetchdoc.p
+ hp?docid=81621
+URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
+END:VEVENT
+BEGIN:VEVENT
 UID:ffdc9d0e1a49e0979212@goldforecastor
 DTSTAMP:20261101T000000Z
 DTSTART:20270509T220000Z
@@ -2675,17 +2692,6 @@ DESCRIPTION:US Retail Sales | 등급 주의 | \n출처: https://www.census.
 URL:https://www.census.gov/economic-indicators/calendar-listview.html
 END:VEVENT
 BEGIN:VEVENT
-UID:63319a045b0ab9bad2fb@goldforecastor
-DTSTAMP:20261101T000000Z
-DTSTART:20270514T135500Z
-DTEND:20270514T143000Z
-SUMMARY:[주의] UMich Consumer Sentiment prelim (+inflation expectations)
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2nd Friday approx (U
- Mich publishes own schedule\; shifts occur)\n출처: https://www.sca.isr.u
- mich.edu/
-URL:https://www.sca.isr.umich.edu/
-END:VEVENT
-BEGIN:VEVENT
 UID:84a48f2d92ab49e02920@goldforecastor
 DTSTAMP:20261101T000000Z
 DTSTART:20270516T220000Z
@@ -2724,6 +2730,17 @@ SUMMARY:[주의] US Initial Jobless Claims (weekly)
 DESCRIPTION:US Initial Jobless Claims | 등급 주의 | rule Thu 08:30\n출
  처: https://www.dol.gov/ui/data.pdf
 URL:https://www.dol.gov/ui/data.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:ef110c02f0f61ba53144@goldforecastor
+DTSTAMP:20261101T000000Z
+DTSTART:20270521T135500Z
+DTEND:20270521T143000Z
+SUMMARY:[주의] UMich Consumer Sentiment final
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/fetchdoc.p
+ hp?docid=81621
+URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 END:VEVENT
 BEGIN:VEVENT
 UID:07379ee547975d790e8f@goldforecastor
@@ -2790,16 +2807,6 @@ URL:https://www.bea.gov/news/schedule (ICS online-calendar-subscription.ics
  )
 END:VEVENT
 BEGIN:VEVENT
-UID:1f2a1c1728a7f767b59b@goldforecastor
-DTSTAMP:20261101T000000Z
-DTSTART:20270528T135500Z
-DTEND:20270528T143000Z
-SUMMARY:[주의] UMich Consumer Sentiment final
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2 weeks after prelim
-  approx\n출처: https://www.sca.isr.umich.edu/
-URL:https://www.sca.isr.umich.edu/
-END:VEVENT
-BEGIN:VEVENT
 UID:f73bc54562dee6222f9f@goldforecastor
 DTSTAMP:20261101T000000Z
 DTSTART:20270530T220000Z
@@ -2827,10 +2834,10 @@ DTSTART:20270531T040000Z
 DTEND:20270601T035900Z
 SUMMARY:[주의] CME Globex metals early halt (no settlement\; US cash clos
  ed): Memorial Day
-DESCRIPTION:CME early halt/holiday | 등급 주의 | halt/close time = ET a
- pprox (12:30/12:45 CT)\; verify CME holiday notice\n출처: https://www.cm
- egroup.com/trading-hours.html#holidays
-URL:https://www.cmegroup.com/trading-hours.html#holidays
+DESCRIPTION:CME early halt/holiday | 등급 주의 | CME official GC hours 
+ (checked 2027-01-02): 13:30 CT = 14:30 ET\n출처: https://www.cmegroup.co
+ m/trading-hours.html
+URL:https://www.cmegroup.com/trading-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:109d73257ce6cf3bdd62@goldforecastor
@@ -3016,10 +3023,10 @@ DTSTAMP:20261101T000000Z
 DTSTART:20270611T135500Z
 DTEND:20270611T143000Z
 SUMMARY:[주의] UMich Consumer Sentiment prelim (+inflation expectations)
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2nd Friday approx (U
- Mich publishes own schedule\; shifts occur)\n출처: https://www.sca.isr.u
- mich.edu/
-URL:https://www.sca.isr.umich.edu/
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/fetchdoc.p
+ hp?docid=81621
+URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 END:VEVENT
 BEGIN:VEVENT
 UID:40953274d9a313e3794e@goldforecastor
@@ -3153,9 +3160,10 @@ DTSTAMP:20261101T000000Z
 DTSTART:20270625T135500Z
 DTEND:20270625T143000Z
 SUMMARY:[주의] UMich Consumer Sentiment final
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2 weeks after prelim
-  approx\n출처: https://www.sca.isr.umich.edu/
-URL:https://www.sca.isr.umich.edu/
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/fetchdoc.p
+ hp?docid=81621
+URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 END:VEVENT
 BEGIN:VEVENT
 UID:3187adb44ce1b88d7d36@goldforecastor
@@ -3278,10 +3286,10 @@ DTSTART:20270705T040000Z
 DTEND:20270706T035900Z
 SUMMARY:[주의] CME Globex metals early halt (no settlement\; US cash clos
  ed): Independence Day (obs)
-DESCRIPTION:CME early halt/holiday | 등급 주의 | halt/close time = ET a
- pprox (12:30/12:45 CT)\; verify CME holiday notice\n출처: https://www.cm
- egroup.com/trading-hours.html#holidays
-URL:https://www.cmegroup.com/trading-hours.html#holidays
+DESCRIPTION:CME early halt/holiday | 등급 주의 | CME official GC hours 
+ (checked 2027-01-02): 13:30 CT = 14:30 ET\n출처: https://www.cmegroup.co
+ m/trading-hours.html
+URL:https://www.cmegroup.com/trading-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:641163f87312ceb585f1@goldforecastor
@@ -3304,17 +3312,6 @@ SUMMARY:[주의] US Initial Jobless Claims (weekly)
 DESCRIPTION:US Initial Jobless Claims | 등급 주의 | rule Thu 08:30\n출
  처: https://www.dol.gov/ui/data.pdf
 URL:https://www.dol.gov/ui/data.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:8bf79677cc369c144fad@goldforecastor
-DTSTAMP:20261101T000000Z
-DTSTART:20270709T135500Z
-DTEND:20270709T143000Z
-SUMMARY:[주의] UMich Consumer Sentiment prelim (+inflation expectations)
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2nd Friday approx (U
- Mich publishes own schedule\; shifts occur)\n출처: https://www.sca.isr.u
- mich.edu/
-URL:https://www.sca.isr.umich.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:9d3793ffccca996de8c4@goldforecastor
@@ -3397,6 +3394,17 @@ DESCRIPTION:US Retail Sales | 등급 주의 | \n출처: https://www.census.
 URL:https://www.census.gov/economic-indicators/calendar-listview.html
 END:VEVENT
 BEGIN:VEVENT
+UID:f309985ea748695ab26d@goldforecastor
+DTSTAMP:20261101T000000Z
+DTSTART:20270716T135500Z
+DTEND:20270716T143000Z
+SUMMARY:[주의] UMich Consumer Sentiment prelim (+inflation expectations)
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/fetchdoc.p
+ hp?docid=81621
+URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
+END:VEVENT
+BEGIN:VEVENT
 UID:cdc5ec4c8f95b95531c7@goldforecastor
 DTSTAMP:20261101T000000Z
 DTSTART:20270718T220000Z
@@ -3445,16 +3453,6 @@ SUMMARY:[주의] ECB press conference
 DESCRIPTION:ECB press conference | 등급 주의 | \n출처: https://www.ec
  b.europa.eu/press/calendars/mgcgc/html/index.en.html
 URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
-END:VEVENT
-BEGIN:VEVENT
-UID:da873cb9befc8f710c24@goldforecastor
-DTSTAMP:20261101T000000Z
-DTSTART:20270723T135500Z
-DTEND:20270723T143000Z
-SUMMARY:[주의] UMich Consumer Sentiment final
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2 weeks after prelim
-  approx\n출처: https://www.sca.isr.umich.edu/
-URL:https://www.sca.isr.umich.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:be5e2f2c58379aa93d40@goldforecastor
@@ -3529,6 +3527,17 @@ DESCRIPTION:US Personal Income/PCE | 등급 주의 | \n출처: https://www.
  bea.gov/news/schedule (ICS online-calendar-subscription.ics)
 URL:https://www.bea.gov/news/schedule (ICS online-calendar-subscription.ics
  )
+END:VEVENT
+BEGIN:VEVENT
+UID:1744f80e45e68d649b46@goldforecastor
+DTSTAMP:20261101T000000Z
+DTSTART:20270730T135500Z
+DTEND:20270730T143000Z
+SUMMARY:[주의] UMich Consumer Sentiment final
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/fetchdoc.p
+ hp?docid=81621
+URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 END:VEVENT
 BEGIN:VEVENT
 UID:453c59181d5599fefe26@goldforecastor
@@ -3726,10 +3735,10 @@ DTSTAMP:20261101T000000Z
 DTSTART:20270813T135500Z
 DTEND:20270813T143000Z
 SUMMARY:[주의] UMich Consumer Sentiment prelim (+inflation expectations)
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2nd Friday approx (U
- Mich publishes own schedule\; shifts occur)\n출처: https://www.sca.isr.u
- mich.edu/
-URL:https://www.sca.isr.umich.edu/
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/fetchdoc.p
+ hp?docid=81621
+URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 END:VEVENT
 BEGIN:VEVENT
 UID:92517ec4fda9c5bb104c@goldforecastor
@@ -3862,9 +3871,10 @@ DTSTAMP:20261101T000000Z
 DTSTART:20270827T135500Z
 DTEND:20270827T143000Z
 SUMMARY:[주의] UMich Consumer Sentiment final
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2 weeks after prelim
-  approx\n출처: https://www.sca.isr.umich.edu/
-URL:https://www.sca.isr.umich.edu/
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/fetchdoc.p
+ hp?docid=81621
+URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 END:VEVENT
 BEGIN:VEVENT
 UID:bcfde2debe294ec59e34@goldforecastor
@@ -3990,10 +4000,10 @@ DTSTART:20270906T040000Z
 DTEND:20270907T035900Z
 SUMMARY:[주의] CME Globex metals early halt (no settlement\; US cash clos
  ed): Labor Day
-DESCRIPTION:CME early halt/holiday | 등급 주의 | halt/close time = ET a
- pprox (12:30/12:45 CT)\; verify CME holiday notice\n출처: https://www.cm
- egroup.com/trading-hours.html#holidays
-URL:https://www.cmegroup.com/trading-hours.html#holidays
+DESCRIPTION:CME early halt/holiday | 등급 주의 | CME official GC hours 
+ (checked 2027-01-02): 13:30 CT = 14:30 ET\n출처: https://www.cmegroup.co
+ m/trading-hours.html
+URL:https://www.cmegroup.com/trading-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:a5ec59926c95d1affe43@goldforecastor
@@ -4041,10 +4051,10 @@ DTSTAMP:20261101T000000Z
 DTSTART:20270910T135500Z
 DTEND:20270910T143000Z
 SUMMARY:[주의] UMich Consumer Sentiment prelim (+inflation expectations)
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2nd Friday approx (U
- Mich publishes own schedule\; shifts occur)\n출처: https://www.sca.isr.u
- mich.edu/
-URL:https://www.sca.isr.umich.edu/
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/fetchdoc.p
+ hp?docid=81621
+URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 END:VEVENT
 BEGIN:VEVENT
 UID:77024aa03e0bc2ce4362@goldforecastor
@@ -4164,9 +4174,10 @@ DTSTAMP:20261101T000000Z
 DTSTART:20270924T135500Z
 DTEND:20270924T143000Z
 SUMMARY:[주의] UMich Consumer Sentiment final
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2 weeks after prelim
-  approx\n출처: https://www.sca.isr.umich.edu/
-URL:https://www.sca.isr.umich.edu/
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/fetchdoc.p
+ hp?docid=81621
+URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 END:VEVENT
 BEGIN:VEVENT
 UID:0d0f6239b78b4632e88d@goldforecastor
@@ -4429,10 +4440,10 @@ DTSTAMP:20261101T000000Z
 DTSTART:20271008T135500Z
 DTEND:20271008T143000Z
 SUMMARY:[주의] UMich Consumer Sentiment prelim (+inflation expectations)
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2nd Friday approx (U
- Mich publishes own schedule\; shifts occur)\n출처: https://www.sca.isr.u
- mich.edu/
-URL:https://www.sca.isr.umich.edu/
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/fetchdoc.p
+ hp?docid=81621
+URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 END:VEVENT
 BEGIN:VEVENT
 UID:b3ef970c85a14b64e349@goldforecastor
@@ -4561,9 +4572,10 @@ DTSTAMP:20261101T000000Z
 DTSTART:20271022T135500Z
 DTEND:20271022T143000Z
 SUMMARY:[주의] UMich Consumer Sentiment final
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2 weeks after prelim
-  approx\n출처: https://www.sca.isr.umich.edu/
-URL:https://www.sca.isr.umich.edu/
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/fetchdoc.p
+ hp?docid=81621
+URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 END:VEVENT
 BEGIN:VEVENT
 UID:3913154815a68d99a5b4@goldforecastor
@@ -4874,6 +4886,17 @@ DESCRIPTION:US Employment Situation | 등급 금지 | \n출처: https://www
 URL:https://www.bls.gov/schedule/2027/home.htm
 END:VEVENT
 BEGIN:VEVENT
+UID:4ac8c57dafe938fbb5e6@goldforecastor
+DTSTAMP:20261101T000000Z
+DTSTART:20271105T135500Z
+DTEND:20271105T143000Z
+SUMMARY:[주의] UMich Consumer Sentiment prelim (+inflation expectations)
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/fetchdoc.p
+ hp?docid=81621
+URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
+END:VEVENT
+BEGIN:VEVENT
 UID:d38938542366c3566992@goldforecastor
 DTSTAMP:20261101T000000Z
 DTSTART:20271105T145500Z
@@ -4956,17 +4979,6 @@ DESCRIPTION:US PPI | 등급 금지 | \n출처: https://www.bls.gov/schedule
 URL:https://www.bls.gov/schedule/2027/home.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:47f15254a27f604d2d2d@goldforecastor
-DTSTAMP:20261101T000000Z
-DTSTART:20271112T145500Z
-DTEND:20271112T153000Z
-SUMMARY:[주의] UMich Consumer Sentiment prelim (+inflation expectations)
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2nd Friday approx (U
- Mich publishes own schedule\; shifts occur)\n출처: https://www.sca.isr.u
- mich.edu/
-URL:https://www.sca.isr.umich.edu/
-END:VEVENT
-BEGIN:VEVENT
 UID:e7662b4d3774080ea399@goldforecastor
 DTSTAMP:20261101T000000Z
 DTSTART:20271114T230000Z
@@ -5015,6 +5027,17 @@ SUMMARY:[주의] US Initial Jobless Claims (weekly)
 DESCRIPTION:US Initial Jobless Claims | 등급 주의 | rule Thu 08:30\n출
  처: https://www.dol.gov/ui/data.pdf
 URL:https://www.dol.gov/ui/data.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:445420c70771243ad2b2@goldforecastor
+DTSTAMP:20261101T000000Z
+DTSTART:20271119T145500Z
+DTEND:20271119T153000Z
+SUMMARY:[주의] UMich Consumer Sentiment final
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/fetchdoc.p
+ hp?docid=81621
+URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 END:VEVENT
 BEGIN:VEVENT
 UID:6864de13ca2f27e8009c@goldforecastor
@@ -5097,20 +5120,10 @@ DTSTART:20271125T050000Z
 DTEND:20271126T045900Z
 SUMMARY:[주의] CME Globex metals early halt (no settlement\; US cash clos
  ed): Thanksgiving
-DESCRIPTION:CME early halt/holiday | 등급 주의 | halt/close time = ET a
- pprox (12:30/12:45 CT)\; verify CME holiday notice\n출처: https://www.cm
- egroup.com/trading-hours.html#holidays
-URL:https://www.cmegroup.com/trading-hours.html#holidays
-END:VEVENT
-BEGIN:VEVENT
-UID:0337710b1c2be7b8b9ea@goldforecastor
-DTSTAMP:20261101T000000Z
-DTSTART:20271126T145500Z
-DTEND:20271126T153000Z
-SUMMARY:[주의] UMich Consumer Sentiment final
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2 weeks after prelim
-  approx\n출처: https://www.sca.isr.umich.edu/
-URL:https://www.sca.isr.umich.edu/
+DESCRIPTION:CME early halt/holiday | 등급 주의 | CME official GC hours 
+ (checked 2027-01-02): 13:30 CT = 14:30 ET\n출처: https://www.cmegroup.co
+ m/trading-hours.html
+URL:https://www.cmegroup.com/trading-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:0dcb4352233ad8f23394@goldforecastor
@@ -5118,10 +5131,10 @@ DTSTAMP:20261101T000000Z
 DTSTART:20271126T050000Z
 DTEND:20271127T045900Z
 SUMMARY:[주의] CME Globex metals early close: Day after Thanksgiving
-DESCRIPTION:CME early halt/holiday | 등급 주의 | halt/close time = ET a
- pprox (12:30/12:45 CT)\; verify CME holiday notice\n출처: https://www.cm
- egroup.com/trading-hours.html#holidays
-URL:https://www.cmegroup.com/trading-hours.html#holidays
+DESCRIPTION:CME early halt/holiday | 등급 주의 | CME official GC hours 
+ (checked 2027-01-02): 13:45 CT = 14:45 ET\n출처: https://www.cmegroup.co
+ m/trading-hours.html
+URL:https://www.cmegroup.com/trading-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:742c54934e77c52a5ec9@goldforecastor
@@ -5221,6 +5234,17 @@ URL:https://www.ismworld.org/supply-management-news-and-reports/reports/rob
  -report-calendar/
 END:VEVENT
 BEGIN:VEVENT
+UID:37b743156c5ab1b19d97@goldforecastor
+DTSTAMP:20261101T000000Z
+DTSTART:20271203T145500Z
+DTEND:20271203T153000Z
+SUMMARY:[주의] UMich Consumer Sentiment prelim (+inflation expectations)
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/fetchdoc.p
+ hp?docid=81621
+URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
+END:VEVENT
+BEGIN:VEVENT
 UID:fa244269b0409dca34c9@goldforecastor
 DTSTAMP:20261101T000000Z
 DTSTART:20271205T230000Z
@@ -5280,17 +5304,6 @@ SUMMARY:[주의] US CPI (Nov) + Real Earnings — tail +60~+90
 DESCRIPTION:US CPI | 등급 주의 | \n출처: https://www.bls.gov/schedule
  /2027/home.htm
 URL:https://www.bls.gov/schedule/2027/home.htm
-END:VEVENT
-BEGIN:VEVENT
-UID:a96d504c7782c75bc4d3@goldforecastor
-DTSTAMP:20261101T000000Z
-DTSTART:20271210T145500Z
-DTEND:20271210T153000Z
-SUMMARY:[주의] UMich Consumer Sentiment prelim (+inflation expectations)
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2nd Friday approx (U
- Mich publishes own schedule\; shifts occur)\n출처: https://www.sca.isr.u
- mich.edu/
-URL:https://www.sca.isr.umich.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:408649eda5f1c03ffbc2@goldforecastor
@@ -5361,6 +5374,17 @@ SUMMARY:[주의] ECB press conference
 DESCRIPTION:ECB press conference | 등급 주의 | \n출처: https://www.ec
  b.europa.eu/press/calendars/mgcgc/html/index.en.html
 URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
+END:VEVENT
+BEGIN:VEVENT
+UID:4041b8a3216a493fed4d@goldforecastor
+DTSTAMP:20261101T000000Z
+DTSTART:20271217T145500Z
+DTEND:20271217T153000Z
+SUMMARY:[주의] UMich Consumer Sentiment final
+DESCRIPTION:UMich prelim/final | 등급 주의 | UMich official release dat
+ es (checked 2027-01-02)\n출처: https://data.sca.isr.umich.edu/fetchdoc.p
+ hp?docid=81621
+URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 END:VEVENT
 BEGIN:VEVENT
 UID:e8615e908c10a2d7291f@goldforecastor
@@ -5446,16 +5470,6 @@ DESCRIPTION:CME early halt/holiday | 등급 주의 | halt/close time = ET a
  pprox (12:30/12:45 CT)\; verify CME holiday notice\n출처: https://www.cm
  egroup.com/trading-hours.html#holidays
 URL:https://www.cmegroup.com/trading-hours.html#holidays
-END:VEVENT
-BEGIN:VEVENT
-UID:03259569960032129c8e@goldforecastor
-DTSTAMP:20261101T000000Z
-DTSTART:20271224T145500Z
-DTEND:20271224T153000Z
-SUMMARY:[주의] UMich Consumer Sentiment final
-DESCRIPTION:UMich prelim/final | 등급 주의 | rule: 2 weeks after prelim
-  approx\n출처: https://www.sca.isr.umich.edu/
-URL:https://www.sca.isr.umich.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:188d8191645fe7768ada@goldforecastor
