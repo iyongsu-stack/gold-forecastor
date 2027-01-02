@@ -18,23 +18,62 @@ details.co-warning{border-left-color:#d9822b}details.co-warning>summary{backgrou
 details.co-danger{border-left-color:#e5533d}details.co-danger>summary{background:rgba(229,83,61,.18)}
 details.co-info{border-left-color:#3a7bd5}details.co-info>summary{background:rgba(58,123,213,.18)}
 details.co-tip,details.co-success{border-left-color:#3cab6e}details.co-tip>summary,details.co-success>summary{background:rgba(60,171,110,.18)}
-</style></head><body><p><a href="../calendar.html">← 캘린더</a> · <a href="index.html">이벤트 목록</a></p><div class="note"><h1>CA CPI — 이벤트 프로필 (후보 가족, 2026-12-14)</h1>
+</style></head><body><p><a href="../calendar.html">← 캘린더</a> · <a href="index.html">이벤트 목록</a></p><div class="note"><h1>CA CPI — 이벤트 프로필</h1>
+<blockquote>자동 생성. 숫자는 아래 출처 파일에서만 옴. 손으로 고칠 내용은 §7 &#x27;사람 메모&#x27; 아래에만 쓸 것(재생성 시 보존).</blockquote>
+<details class="co co-tip" open><summary>📖 CA CPI 쉽게 — (미작성 — 규칙/13_이벤트 쉬운 설명.md 에 &#x27;## CA CPI&#x27; 추가)</summary></details>
+<h2>1. 무엇·언제</h2>
+<ul><li>등급: <strong>무시</strong> (2026-11 등급표) · 발표 시각(ET): 08:30 · 차단 창: 08:30 ~ 08:45 ET</li><li>2026-11 ~ 2027-12 예정 12회 · 분류 <code>macro_foreign</code> · 일정 신뢰도 <code>high</code></li><li>출처: <a href="https://www150.statcan.gc.ca/release-diffusion/2027-eng.pdf">https://www150.statcan.gc.ca/release-diffusion/2027-eng.pdf</a></li><li>다음 발생:</li><ul><li>2027-01-18 Mon 08:30 ET / 2027-01-18 22:30 KST — Canada CPI (StatCan) [무시] </li><li>2027-02-16 Tue 08:30 ET / 2027-02-16 22:30 KST — Canada CPI (StatCan) [무시] </li><li>2027-03-15 Mon 08:30 ET / 2027-03-15 21:30 KST — Canada CPI (StatCan) [무시] </li><li>2027-04-19 Mon 08:30 ET / 2027-04-19 21:30 KST — Canada CPI (StatCan) [무시] </li><li>2027-05-17 Mon 08:30 ET / 2027-05-17 21:30 KST — Canada CPI (StatCan) [무시] </li><li>2027-06-21 Mon 08:30 ET / 2027-06-21 21:30 KST — Canada CPI (StatCan) [무시] </li></ul></ul>
+<h2>2. 왜 금을 움직이나 (메커니즘)</h2>
+<p><strong>가족별 조사 노트</strong> (<a href="../events/CA CPI.html">01_메커니즘 조사</a>)</p>
+<blockquote>대상: 캐나다 CPI(Consumer Price Index, 소비자물가지수, StatCan(Statistics Canada, 캐나다 통계청)). 모든 수치는 옆 URL·파일이 근거. 검증 불가 항목은 &quot;(미확인)&quot;. 매매 조언 아님. 저영향 후보 — 축약 노트.</blockquote>
+<h4>1. 무엇이 발표되나</h4>
+<ul><li>08:30 ET: 헤드라인 CPI y/y·m/m, BoC(Bank of Canada, 캐나다 중앙은행) 선호 근원지표 CPI-Median·CPI-Trim·CPI-Common. 출처 이력 Investing https://www.investing.com/economic-calendar/cpi-741 · FF(Forex Factory, 포렉스팩토리(경제 캘린더 사이트)) <code>calendar/ff_week_2026-W51.csv</code>.</li><li>2026 경로(Investing 이력): y/y 1.8%(2월분) → 3.2%(5월분) → 3.1%(10월분). 12-14 컨센 2.6%.</li></ul>
+<h4>2. 금으로 전달되는 경로</h4>
+<ul><li><strong>2차 환율 경로</strong>: 상방 놀람 → BoC 추가 인상 기대(BoC 10-28·12-09 연속 인상, <a href="../events/BoC decision.html">00_프로필</a>) → CAD(Canadian Dollar, 캐나다 달러)↑ → DXY(US Dollar Index, 달러지수) 미세↓ → 금 미약한 ↑.</li><li><strong>글로벌 금리 경로</strong>: 에너지발 인플레 동조 읽힘이면 미 금리 기대 상승 → 금 ↓. 두 경로 부호 반대 → 사전 방향 없음.</li><li>미 실질금리 직접 경로 없음.</li></ul>
+<h4>3. 놀람 측정</h4>
+<ul><li><strong>놀람 측정(2026-12-14, <code>surprise/CA CPI_surprise.md</code>)</strong>: Investing 이력 y/y 39건(2023-09~2026-11, 컨센 결측 8) → 1분봉 범위 n=9: ρ(|놀람| vs 5분) 0.23 · 15분 0.06 · 부호 일치율 0.71(n=7, 상방→금↓ 가정) · 제안 문턱 |놀람| ≥0.10pp(참고만, ρ&lt;0.3). 큰 반응 3건 중 2건이 ±0.1pp 놀람 — 놀람 크기가 반응을 설명하지 못함.</li><li>놀람 = 실제 y/y − 컨센(pp). 데이터 <code>candidates/CA_CPI_surprise.csv</code>.</li></ul>
+<h4>4. 과거 사례 (GC 1분봉 시뮬 <code>candidates/CA_CPI_sim.csv</code>)</h4>
+<table><tr><th>발표 (ET)</th><th>y/y 실제/컨센</th><th>1분 $</th><th>5분 %</th><th>15분 $</th><th>60분 $</th><th>같은 분</th></tr><tr><td>2025-08-19 08:30</td><td>1.7/1.7</td><td>2.0</td><td>0.075</td><td>3.7</td><td>13.6</td><td>US Housing Starts</td></tr><tr><td>2025-09-16 08:30</td><td>1.9/2.0</td><td>3.8</td><td>0.097</td><td>4.2</td><td>6.2</td><td>US Retail Sales</td></tr><tr><td>2025-10-21 08:30</td><td>2.4/2.3</td><td>4.8</td><td><strong>0.293</strong></td><td>13.0</td><td>39.6</td><td>금 −5.7% 폭락일</td></tr><tr><td>2025-11-17 08:30</td><td>2.2/(미확인)</td><td>2.5</td><td>0.072</td><td>9.5</td><td>17.9</td><td>—</td></tr><tr><td>2025-12-15 08:30</td><td>2.2/2.3</td><td>1.2</td><td>0.064</td><td>4.2</td><td>18.5</td><td>—</td></tr><tr><td>2026-01-19 08:30</td><td>2.4/2.2</td><td>1.6</td><td>0.045</td><td>5.3</td><td>10.3</td><td>미 휴장(MLK(Martin Luther King Jr. Day, 마틴 루서 킹 데이(미 공휴일)))</td></tr><tr><td>2026-02-17 08:30</td><td>2.3/2.4</td><td>5.3</td><td>0.245</td><td>12.4</td><td>85.0</td><td>—</td></tr><tr><td>2026-03-16 08:30</td><td>1.8/(미확인)</td><td>2.6</td><td>0.101</td><td>5.2</td><td>12.1</td><td>—</td></tr><tr><td>2026-04-20 08:30</td><td>2.4/2.5</td><td>3.8</td><td>0.077</td><td>7.1</td><td>20.6</td><td>—</td></tr><tr><td>2026-05-19 08:30</td><td>2.8/3.1</td><td>2.4</td><td>0.084</td><td>6.4</td><td>53.7</td><td>—</td></tr><tr><td>2026-06-22 08:30</td><td>3.2/(미확인)</td><td>4.0</td><td>0.124</td><td>8.0</td><td>23.3</td><td>—</td></tr><tr><td>2026-07-20 08:30</td><td>2.8/(미확인)</td><td>1.4</td><td>0.049</td><td>6.9</td><td>6.9</td><td>—</td></tr><tr><td>2026-08-17 08:30</td><td>3.0/(미확인)</td><td>5.1</td><td>0.115</td><td>7.0</td><td>8.3</td><td>—</td></tr><tr><td>2026-09-14 08:30</td><td>3.0/3.0</td><td>2.8</td><td>0.069</td><td>13.3</td><td>33.3</td><td>—</td></tr></table>
+<ul><li>2026-01-19 은 미 MLK 휴일(미 현물·지표 없음) — 휴일 판단은 일반 지식, 이번 run 에서 페이지로 확인하지 않음 (미확인).</li></ul>
+<h4>5. 조건부 시나리오 표</h4>
+<table><tr><th>조건</th><th>금 방향(이론)</th><th>크기 기대(실측 기반)</th><th>주의</th></tr><tr><td>컨센(y/y 2.6%) 부합 ±0.1pp</td><td>중립</td><td>5분 ≈4달러(중앙)</td><td>방향 정보 없음(5/14 상승)</td></tr><tr><td>상방 놀람 ≥0.2pp</td><td>CAD↑ → 금 약한 ↑ / 동조 긴축 읽힘이면 ↓</td><td>5분 p90 ≈10달러 상한</td><td>부호 일치율 0.71(n=7) 참고만</td></tr><tr><td>하방 놀람 ≥0.2pp</td><td>반대</td><td>5분 ≈4달러</td><td>하방 n=5 5분 중앙 0.08%</td></tr></table>
+<h4>6. 겹치는 이벤트·주의점</h4>
+<ul><li>08:30 ET 미 지표와 같은 분인 달은 분리 불가(2/14). 12-14 는 FF 상 FOMC(Federal Open Market Committee, 연방공개시장위원회(미 연준 금리결정회의)) 위원 Musalem 발언 08:30 ET 겹침(Low).</li><li>09:30 ET 미 현물 개장이 60분 창에 섞인다.</li></ul>
+<h4>7. 학술·분석 문헌</h4>
+<ul><li>(미확인 — 이번 run 예산 밖).</li></ul>
+<h4>8. 결론</h4>
+<ul><li><strong>무시</strong>. n=14 5분 0.081/0.209%(3.8/10.3달러), 이상치 제외 0.077/0.122%, 08:30 ET 매크로 없는 평일 대조 0.108/0.227% → 순증분 음수, 거래량 ×0.88. 놀람 ρ 0.23. 캘린더 등록은 월간 갱신 안건(무시·창 없음, 주의 시각 08:29~08:35 ET).</li></ul>
+<h2>3. 과거 영향 실측 (GC 1분봉 2025-07 ~ 2026-10, <code>gold_events_impact_by_family.csv</code>)</h2>
+<p>(미확인 — 실측 표본 없음)</p>
+<p><strong>놀람(실제−컨센서스) vs 반응</strong> (<code>gold_event_surprise.py</code>, <code>CA CPI_surprise.md</code>)</p>
+<ul><li>|놀람| vs 5분 이동폭 Spearman ρ = <strong>0.23</strong> (n=9); vs 15분 ρ = 0.06</li><li>부호 일치율(상방 놀람→금↓, 하방 놀람→금↑) = <strong>0.71</strong> (n=7; 0.5 = 무작위)</li><li>상방 놀람 n=2: 5분 이동폭 중앙 0.17%, 순방향 중앙 -0.12%</li><li>하방 놀람 n=5: 5분 이동폭 중앙 0.08%, 순방향 중앙 +0.01%</li></ul>
+<table><tr><th>¦놀람¦ 3분위</th><th>n</th><th>범위</th><th>5분 중앙 %</th><th>5분 p90 %</th><th>진정 중앙(분)</th></tr><tr><td>소</td><td>3</td><td>0.00~0.10</td><td>0.07</td><td>0.07</td><td>0</td></tr><tr><td>중</td><td>4</td><td>0.10~0.10</td><td>0.17</td><td>0.28</td><td>0</td></tr><tr><td>대</td><td>2</td><td>0.20~0.30</td><td>0.06</td><td>0.08</td><td>0</td></tr></table>
+<p>큰 반응 3건(놀람 크기와 대조): 2025-10-21 놀람 +0.10 → 5분 0.29%; 2026-02-17 놀람 -0.10 → 5분 0.24%; 2025-09-16 놀람 -0.10 → 5분 0.10%</p>
+<p><strong>제안 놀람 문턱(통계적)</strong>: |놀람| ≥ 0.10pp (상위 1/3). 단, ρ&lt;0.3 이면 놀람 크기가 반응을 설명하지 못하므로 문턱은 &#x27;참고&#x27;로만 쓰고 등급은 반응 분포(프로필 §3)로 정한다.</p>
+<h2>4. 발생별 기록 (0건, <code>gold_events_event_occurrences.csv</code>)</h2>
+<p>(미확인 — 1분봉 실측 구간에 발생 없음 또는 가족 매핑 없음)</p>
+<h2>5. 발생별 전망·결과</h2>
+<ul><li>폴더 <code>CA CPI/발생/</code> 에 <code>YYYY-MM-DD.md</code> 한 장씩. 예측 런이 <strong>전망</strong>(컨센서스·놀람 문턱·조건부 시나리오·예상 폭)을 쓰고, 복기 런이 같은 파일에 <strong>결과</strong>(실제값·1/5/60분 이동·방향·원인 분류 A~H)를 덧붙인다. 형식: <code>규칙/21_이벤트 분석 자료.md</code>.</li><li>지금까지 작성된 것:</li><ul><li><a href="../events/CA CPI/2026-12-14.html">2026-12-14</a></li></ul></ul>
+<h2>6. 조사 과제 (미확인)</h2>
+<ul><li>메커니즘·정상 범위·놀람 문턱 — 읽기 노트에 없음. 웹 조사(영어) 뒤 §7 에 출처와 함께 기록</li><li>실측 반응 — 1분봉 이벤트 연구에 가족 추가 요청(@datacollect / gold_events_phase2.py)</li></ul>
+<h2>7. 사람 메모</h2>
+<ul><li>(봇, 2026-12-14) 신규 가족 run 생성. 후보 행: 작업목록 11-16 &#x27;Canada CPI&#x27; + FF W51 High(CAD). 후보 중 다음 발생이 가장 가까워(오늘) 선택.</li></ul>
+<h3>등록 전 수동 프로필</h3>
+<p>(캘린더 등록 때 위 §1~§6이 자동 생성본으로 바뀌어, 손으로 쓴 실측·설명을 옮겨 둔다. 일정과 등급은 위가 최신이다.)</p>
 <details class="co co-tip" open><summary>📖 캐나다 CPI(Consumer Price Index, 소비자물가지수) 쉽게 — 매월 중순 08:30 ET, 금에는 거의 영향 없음</summary><ul><li><strong>약어 풀이</strong>: CPI(Consumer Price Index, 소비자물가지수) · StatCan(Statistics Canada, 캐나다 통계청) · BoC(Bank of Canada, 캐나다 중앙은행) · CAD(Canadian Dollar, 캐나다 달러) · ET(Eastern Time, 미 동부시) · KST(Korea Standard Time, 한국시)</li></ul>
 <ul><li><strong>간단히</strong>: 캐나다 물가 상승률. 오타와 = 뉴욕 같은 시간대라 늘 08:30 ET. FF(Forex Factory, 포렉스팩토리(경제 캘린더 사이트)) High(CAD).</li></ul>
 <ul><li><strong>금값에 주는 영향</strong>: 실측 5분 중앙 <strong>3.8달러</strong>(0.081%), n=14 — 08:30 ET 매크로 없는 평일 대조 0.108% 보다 <strong>작다</strong>. 놀람 크기와 반응 상관 ρ 0.23(약함).</li></ul></details>
 <blockquote>숫자는 <code>/Volumes/MyNas/Analysis/gold_events/candidates/CA_CPI_sim.md</code>·<code>CA_CPI_sim.csv</code>·<code>CA_CPI_clean_sim.md</code>·<code>US_0830_control_noMacro_sim.md</code>·<code>/Volumes/MyNas/Analysis/gold_events/surprise/CA CPI_surprise.md</code>(GC(Gold futures, COMEX(Commodity Exchange Inc., 뉴욕상품거래소) 금 선물) 1분봉 시뮬, 2026-12-14)에서만 옴. 매매 조언 아님.</blockquote>
-<h2>1. 무엇·언제</h2>
+<h4>1. 무엇·언제</h4>
 <ul><li>StatCan 월간 CPI(헤드라인 y/y·m/m, BoC 근원 Median·Trimmed·Common 동시). 매월 중순 <strong>08:30 ET</strong>(DST(Daylight Saving Time, 서머타임) 미국과 동일) → KST 여름 <strong>21:30</strong> · 겨울 <strong>22:30</strong>. 세션: London 08:00 → NY(New York, 뉴욕) 09:30 구간 → <strong>유럽 세션</strong>.</li><li>과거 일시(Investing.com 이력표 https://www.investing.com/economic-calendar/cpi-741 , 표시 KST 21:30/22:30 = 같은 날 08:30 ET) 39건(2023-09-19 ~ 2026-11-16) → <code>candidates/CA_CPI_dates.csv</code>. 1분봉 범위(2025-07-29~2026-10-14) 안 14건.</li><li>같은 분 미 지표 겹침(<code>results/event_occurrences.csv</code> 08:00~09:00 ET): 2025-08-19(US Housing Starts) · 2025-09-16(US Retail Sales·Import/Export Prices) — 나머지 12건 단독 → <code>CA_CPI_clean_dates.csv</code>.</li><li>예정: <strong>2026-12-14(월) 08:30 ET = 22:30 KST</strong> (11월분) · 2027 일정은 (미확인 — StatCan 차년도 공표 뒤 보강).</li><li>컨센(12-14): y/y <strong>2.6%</strong> / 이전 3.1%(Investing cpi-741) · m/m <strong>−0.4%</strong> / 이전 0.2%, Median 2.1%·Trimmed 1.9%·Common 2.6%(FF <code>calendar/ff_week_2026-W51.csv</code>).</li><li>분류 제안 <code>macro_intl</code> · 일정 신뢰도 <code>high</code>(StatCan 사전 공표).</li></ul>
-<h2>2. 왜 금을 움직이나 (요약 — 상세는 <a href="../events/CA CPI.html">01_메커니즘 조사</a>)</h2>
+<h4>2. 왜 금을 움직이나 (요약 — 상세는 <a href="../events/CA CPI.html">01_메커니즘 조사</a>)</h4>
 <p>2차 환율 경로: 상방 놀람 → BoC 인상 기대 → CAD↑ → DXY(US Dollar Index, 달러지수) 미세↓ → 금 미약한 ↑. 미 실질금리 직접 경로 없음. 2026 에너지발 인플레기에는 &#x27;글로벌 동시 인상&#x27; 읽힘으로 반대 부호 가능.</p>
-<h2>3. 과거 영향 실측 (GC 1분봉 2025-07-29 ~ 2026-10-14, 시뮬 2026-12-14)</h2>
+<h4>3. 과거 영향 실측 (GC 1분봉 2025-07-29 ~ 2026-10-14, 시뮬 2026-12-14)</h4>
 <table><tr><th>실측 가족</th><th>n</th><th>1분 중앙/p90 (%)</th><th>5분 중앙/p90 (%)</th><th>15분 중앙/p90 (%)</th><th>60분 중앙/p90 (%)</th><th>진정 중앙/p90 (분)</th><th>거래량 ×(0~4분)</th><th>p99 초과 비율</th><th>제안 등급</th></tr><tr><td>CA(Canada, 캐나다) CPI (전체)</td><td>14</td><td>0.062 / 0.107</td><td><strong>0.081 / 0.209</strong></td><td>0.151 / 0.278</td><td>0.413 / 1.078</td><td>0 / 8</td><td>0.88</td><td>0.00</td><td><strong>무시</strong></td></tr><tr><td>미 지표 겹침 없는 날</td><td>12</td><td>0.062 / 0.108</td><td>0.081 / 0.233</td><td>0.163 / 0.288</td><td>0.419 / 1.131</td><td>0 / 13</td><td>0.81</td><td>0.00</td><td>무시</td></tr><tr><td>2025-10-21 제외</td><td>13</td><td>—</td><td>0.077 / 0.122</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>무시</td></tr><tr><td>대조: 08:30 ET 매크로 없는 평일 (<code>US_0830_control_noMacro_sim.md</code>)</td><td>164</td><td>0.057 / 0.145</td><td>0.108 / 0.227</td><td>0.186 / 0.375</td><td>0.361 / 0.872</td><td>0 / 22</td><td>1.10</td><td>0.04</td><td>무시</td></tr></table>
 <ul><li>달러 환산(sim.csv): 5분 중앙 <strong>3.8달러</strong> / p90 10.3 · 1분 2.7 / 5.0 · 15분 6.9 / 12.8 · 60분 18.2 / 49.5.</li><li><strong>순증분</strong>: 5분 중앙 −0.027%p(대조보다 작다). 거래량 배수 0.88 — 발표 분에 거래량이 늘지 않는다.</li><li>5분 순방향: 5/14 상승 — 방향 정보 없음.</li><li>60분 p90 1.08% 는 09:30 ET 미 현물 개장·10:00 LBMA(London Bullion Market Association, 런던금시장연합회) PM 이 섞인 값(2026-02-17 60분 85달러) — CPI 효과 아님.</li><li><strong>이상치</strong>: 2025-10-21 5분 13.0달러(0.293%, 최대). 그날 금은 전일 사상 최고(≈4,400) 뒤 하루 −5.7%, 12년 만 최대 일간 하락(Investopedia https://www.investopedia.com/gold-plunges-from-record-high-with-biggest-one-day-decline-in-12-years-11834137 · Reuters https://www.reuters.com/world/india/golds-record-run-pauses-investors-book-profits-2025-10-21/). 놀람 +0.1pp(2.4 vs 2.3) → <strong>분리 불가</strong>. 제외 중앙 0.077%.</li><li><strong>놀람 분석</strong>(<code>surprise/CA CPI_surprise.md</code>, Investing 이력 y/y, 단위 pp): Spearman ρ(|놀람| vs 5분) <strong>0.23</strong>(n=9) · 15분 ρ 0.06 · 부호 일치율 0.71(n=7) · 제안 문턱 |놀람| ≥0.10pp — ρ&lt;0.3 이라 <strong>문턱은 참고만</strong>.</li></ul>
-<h2>4. 차단 창 제안</h2>
+<h4>4. 차단 창 제안</h4>
 <ul><li>등급 <strong>무시</strong> → 차단 창 없음. 예측 노트에는 &quot;반응 확인용 주의 시각&quot; 08:29~08:35 ET(겨울 22:29~22:35 KST)만(필수 아님).</li></ul>
-<h2>5. 다음 발생</h2>
+<h4>5. 다음 발생</h4>
 <ul><li><strong>2026-12-14 08:30 ET / 22:30 KST</strong>(유럽 세션, 11월분) — <a href="../events/CA CPI/2026-12-14.html">2026-12-14</a>.</li><li>그다음 2027-01 중순(미확인).</li></ul>
-<h2>6. 조사 과제</h2>
-<ul><li>1분봉 확장(@datacollect) 뒤 2026-10-19·11-16·12-14 추가 재시뮬(n=17).</li><li>m/m 놀람·BoC 근원(Median/Trimmed) 놀람 이력 — 이번엔 y/y 만. 헤드라인 y/y 컨센 결측 8건(Investing 공란).</li><li>CAD 1분 반응(USDCAD(US Dollar / Canadian Dollar, 달러·캐나다달러 환율))과 금 반응 비교 — 환율 경로가 실제로 작동하는지.</li></ul>
-<h2>7. 사람 메모</h2>
-<ul><li>(봇, 2026-12-14) 신규 가족 run 생성. 후보 행: 작업목록 11-16 &#x27;Canada CPI&#x27; + FF W51 High(CAD). 후보 중 다음 발생이 가장 가까워(오늘) 선택.</li></ul></div></body></html>
+<h4>6. 조사 과제</h4>
+<ul><li>1분봉 확장(@datacollect) 뒤 2026-10-19·11-16·12-14 추가 재시뮬(n=17).</li><li>m/m 놀람·BoC 근원(Median/Trimmed) 놀람 이력 — 이번엔 y/y 만. 헤드라인 y/y 컨센 결측 8건(Investing 공란).</li><li>CAD 1분 반응(USDCAD(US Dollar / Canadian Dollar, 달러·캐나다달러 환율))과 금 반응 비교 — 환율 경로가 실제로 작동하는지.</li></ul></div></body></html>

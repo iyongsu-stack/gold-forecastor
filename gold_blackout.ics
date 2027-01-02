@@ -656,6 +656,17 @@ URL:https://www.bea.gov/news/schedule (ICS online-calendar-subscription.ics
  )
 END:VEVENT
 BEGIN:VEVENT
+UID:e5c39ec27c90a95e8ac6@goldforecastor
+DTSTAMP:20261101T000000Z
+DTSTART:20261223T132500Z
+DTEND:20261223T140000Z
+SUMMARY:[주의] US Initial Jobless Claims (weekly)
+DESCRIPTION:US Initial Jobless Claims | 등급 주의 | DOL press release l
+ ist: released 2026-12-23\n출처: https://oui.doleta.gov/press/2026/122326
+ .pdf
+URL:https://oui.doleta.gov/press/2026/122326.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:f2247e1cfb9f321ad2da@goldforecastor
 DTSTAMP:20261101T000000Z
 DTSTART:20261223T132500Z
@@ -676,16 +687,6 @@ SUMMARY:[주의] US New Home Sales (November 2026)
 DESCRIPTION:US New Home Sales | 등급 주의 | \n출처: https://www.censu
  s.gov/economic-indicators/calendar-listview.html
 URL:https://www.census.gov/economic-indicators/calendar-listview.html
-END:VEVENT
-BEGIN:VEVENT
-UID:4ab9a438a28dc3edf1a5@goldforecastor
-DTSTAMP:20261101T000000Z
-DTSTART:20261224T132500Z
-DTEND:20261224T140000Z
-SUMMARY:[주의] US Initial Jobless Claims (weekly)
-DESCRIPTION:US Initial Jobless Claims | 등급 주의 | rule Thu 08:30\n출
- 처: https://www.dol.gov/ui/data.pdf
-URL:https://www.dol.gov/ui/data.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:8d6bbdfd1104f0bb22a0@goldforecastor
@@ -3075,10 +3076,9 @@ DTSTART:20270618T040000Z
 DTEND:20270619T035900Z
 SUMMARY:[주의] CME Globex metals early halt (no settlement\; US cash clos
  ed): Juneteenth (obs)
-DESCRIPTION:CME early halt/holiday | 등급 주의 | halt/close time = ET a
- pprox (12:30/12:45 CT)\; verify CME holiday notice\n출처: https://www.cm
- egroup.com/trading-hours.html#holidays
-URL:https://www.cmegroup.com/trading-hours.html#holidays
+DESCRIPTION:CME early halt/holiday | 등급 주의 | CME official GC hours:
+  12:00 CT = 13:00 ET\n출처: https://www.cmegroup.com/trading-hours.html
+URL:https://www.cmegroup.com/trading-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:bca2c691ac54f9203ba9@goldforecastor
@@ -4608,17 +4608,6 @@ DESCRIPTION:US Durable Goods Orders | 등급 주의 | \n출처: https://www
 URL:https://www.census.gov/economic-indicators/calendar-listview.html
 END:VEVENT
 BEGIN:VEVENT
-UID:a61933ba3260eeba00ee@goldforecastor
-DTSTAMP:20261101T000000Z
-DTSTART:20271027T175000Z
-DTEND:20271027T194000Z
-SUMMARY:[금지] FOMC decision + press conference
-DESCRIPTION:FOMC decision | 등급 금지 | FOMC rate decision\; FOMC Chair
-  press conference\n출처: https://www.federalreserve.gov/monetarypolicy/f
- omccalendars.htm
-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
-END:VEVENT
-BEGIN:VEVENT
 UID:21ac12ff4e32bc04f7d5@goldforecastor
 DTSTAMP:20261101T000000Z
 DTSTART:20271028T121000Z
@@ -5009,13 +4998,14 @@ DESCRIPTION:US Retail Sales | 등급 주의 | \n출처: https://www.census.
 URL:https://www.census.gov/economic-indicators/calendar-listview.html
 END:VEVENT
 BEGIN:VEVENT
-UID:0649e679f61aa33c0235@goldforecastor
+UID:78a74eae280f3f46e2c6@goldforecastor
 DTSTAMP:20261101T000000Z
-DTSTART:20271117T185500Z
-DTEND:20271117T192000Z
-SUMMARY:[주의] FOMC minutes (meeting 2027-10-27) (tentative)
-DESCRIPTION:FOMC minutes | 등급 주의 | rule: 3 weeks after decision\n
- 출처: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+DTSTART:20271117T185000Z
+DTEND:20271117T204000Z
+SUMMARY:[금지] FOMC decision + press conference (SEP)
+DESCRIPTION:FOMC decision | 등급 금지 | FOMC rate decision + SEP/dot pl
+ ot\; FOMC Chair press conference\n출처: https://www.federalreserve.gov/m
+ onetarypolicy/fomccalendars.htm
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
@@ -5265,14 +5255,13 @@ DESCRIPTION:US Productivity/ULC | 등급 주의 | \n출처: https://www.bls
 URL:https://www.bls.gov/schedule/2027/home.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:74a84273da62f37eb3e1@goldforecastor
+UID:2b51ceb57c2b541a1edf@goldforecastor
 DTSTAMP:20261101T000000Z
-DTSTART:20271208T185000Z
-DTEND:20271208T204000Z
-SUMMARY:[금지] FOMC decision + press conference (SEP)
-DESCRIPTION:FOMC decision | 등급 금지 | FOMC rate decision + SEP/dot pl
- ot\; FOMC Chair press conference\n출처: https://www.federalreserve.gov/m
- onetarypolicy/fomccalendars.htm
+DTSTART:20271208T185500Z
+DTEND:20271208T192000Z
+SUMMARY:[주의] FOMC minutes (meeting 2027-11-17) (tentative)
+DESCRIPTION:FOMC minutes | 등급 주의 | rule: 3 weeks after decision\n
+ 출처: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
@@ -5480,16 +5469,6 @@ SUMMARY:[주의] Sunday Globex reopen (18:00 ET)
 DESCRIPTION:Sunday Globex open | 등급 주의 | window 18:00-19:00 ET\n출
  처: https://www.cmegroup.com/trading-hours.html
 URL:https://www.cmegroup.com/trading-hours.html
-END:VEVENT
-BEGIN:VEVENT
-UID:9ddea756670914eedef9@goldforecastor
-DTSTAMP:20261101T000000Z
-DTSTART:20271229T185500Z
-DTEND:20271229T192000Z
-SUMMARY:[주의] FOMC minutes (meeting 2027-12-08) (tentative)
-DESCRIPTION:FOMC minutes | 등급 주의 | rule: 3 weeks after decision\n
- 출처: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:b4c2e45b3850f8d9f55b@goldforecastor

@@ -18,25 +18,63 @@ details.co-warning{border-left-color:#d9822b}details.co-warning>summary{backgrou
 details.co-danger{border-left-color:#e5533d}details.co-danger>summary{background:rgba(229,83,61,.18)}
 details.co-info{border-left-color:#3a7bd5}details.co-info>summary{background:rgba(58,123,213,.18)}
 details.co-tip,details.co-success{border-left-color:#3cab6e}details.co-tip>summary,details.co-success>summary{background:rgba(60,171,110,.18)}
-</style></head><body><p><a href="../calendar.html">← 캘린더</a> · <a href="index.html">이벤트 목록</a></p><div class="note"><h1>US Advance Goods Trade — 이벤트 프로필 (후보 가족, 2026-12-23)</h1>
+</style></head><body><p><a href="../calendar.html">← 캘린더</a> · <a href="index.html">이벤트 목록</a></p><div class="note"><h1>US Advance Goods Trade — 이벤트 프로필</h1>
+<blockquote>자동 생성. 숫자는 아래 출처 파일에서만 옴. 손으로 고칠 내용은 §7 &#x27;사람 메모&#x27; 아래에만 쓸 것(재생성 시 보존).</blockquote>
+<details class="co co-tip" open><summary>📖 US Advance Goods Trade 쉽게 — (미작성 — 규칙/13_이벤트 쉬운 설명.md 에 &#x27;## US Advance Goods Trade&#x27; 추가)</summary></details>
+<h2>1. 무엇·언제</h2>
+<ul><li>등급: <strong>무시</strong> (2026-11 등급표) · 발표 시각(ET): 08:30 · 차단 창: 08:30 ~ 08:45 ET</li><li>2026-11 ~ 2027-12 예정 12회 · 분류 <code>macro_us</code> · 일정 신뢰도 <code>high</code></li><li>출처: <a href="https://www.census.gov/economic-indicators/calendar-listview.html">https://www.census.gov/economic-indicators/calendar-listview.html</a></li><li>다음 발생:</li><ul><li>2027-01-27 Wed 08:30 ET / 2027-01-27 22:30 KST — US Advance Goods Trade (Census) [무시] </li><li>2027-02-26 Fri 08:30 ET / 2027-02-26 22:30 KST — US Advance Goods Trade (Census) [무시] </li><li>2027-03-26 Fri 08:30 ET / 2027-03-26 21:30 KST — US Advance Goods Trade (Census) [무시] </li><li>2027-04-28 Wed 08:30 ET / 2027-04-28 21:30 KST — US Advance Goods Trade (Census) [무시] </li><li>2027-05-28 Fri 08:30 ET / 2027-05-28 21:30 KST — US Advance Goods Trade (Census) [무시] </li><li>2027-06-28 Mon 08:30 ET / 2027-06-28 21:30 KST — US Advance Goods Trade (Census) [무시] </li></ul></ul>
+<h2>2. 왜 금을 움직이나 (메커니즘)</h2>
+<p><strong>가족별 조사 노트</strong> (<a href="../events/US Advance Goods Trade.html">01_메커니즘 조사</a>)</p>
+<blockquote>대상: Census Advance Economic Indicators Report(상품 무역수지·도매재고·소매재고 속보). 모든 수치는 옆 URL·파일이 근거. 검증 불가 항목은 &quot;(미확인)&quot;. 매매 조언 아님. 저영향 가족 — 축약 노트.</blockquote>
+<h4>1. 무엇이 발표되나</h4>
+<ul><li>전월 상품(서비스 제외) 수출입 차액 속보 + 도매·소매 재고 속보. 정식 무역수지(BEA(Bureau of Economic Analysis, 미국 경제분석국)·Census, 서비스 포함)는 약 1주 뒤.</li><li>시각: 08:30 ET 고정(https://census.gov/econ/indicators/release_schedule.html). 최근 값(FX(Foreign Exchange, 외환) Blue https://api.fxblue.com/calendar/item/Goods_Trade_Balance_US): 11-27 −149.5B(컨센 −131B) · 10-28 −134.9B(−128.7B) · 09-30 −132.6B(−108.5B) · 08-27 −118.8B(−99B).</li><li>10월분 보도자료 CB26-195(2026-11-27): 다음 발표 12-28(https://census.gov/econ/indicators/advance_report.pdf).</li></ul>
+<h4>2. 금으로 전달되는 경로</h4>
+<ul><li><strong>GDP(Gross Domestic Product, 국내총생산) 순수출 경로(약함)</strong>: 적자 확대 → GDPNow 등 분기 성장 추정 하향 → 성장·금리 기대↓ → 금↑(소폭). 2026 하반기 적자가 컨센을 계속 크게 넘음(09·10·11월 −16~−24B) — 놀람이 한쪽으로 쏠림.</li><li><strong>재고 경로</strong>: 재고 속보 → GDP 재고투자 추정. 시장 헤드라인은 상품수지.</li><li><strong>시각 효과</strong>: 08:30 ET 는 미 주요 지표가 몰리는 분 — 10건 중 6건이 PCE(Personal Consumption Expenditures (price index), 개인소비지출 물가지수)·GDP·내구재·청구·ADP(Automatic Data Processing (National Employment Report), ADP 민간고용보고서) 와 겹쳐 반응이 그쪽 몫.</li></ul>
+<h4>3. 놀람 측정</h4>
+<ul><li>놀람 = 실제 − FX Blue 컨센(10억달러). <code>candidates/US_Advance_Goods_Trade_surprise.csv</code>(8행; 반응 매칭 7) → <code>surprise/US Advance Goods Trade_surprise.md</code>.</li><li>통계(2026-12-23, n=7): |놀람| vs 5분 Spearman ρ <strong>−0.14</strong>, vs 15분 0.32; 부호 일치율 <strong>0.57</strong>; 상방 n=2 5분 중앙 0.19% / 하방 n=5 0.14%. 통계 문턱 |놀람| ≥19.8B(참고만) — 놀람 크기가 반응을 설명하지 못함.</li></ul>
+<h4>4. 과거 사례 (GC 1분봉 시뮬 <code>candidates/US_Advance_Goods_Trade_sim.csv</code>)</h4>
+<table><tr><th>발표(ET)</th><th>실제 vs 컨센(B)</th><th>5분 $ / %</th><th>5분 순방향 %</th><th>같은 분</th><th>비고</th></tr><tr><td>2025-07-29 08:30</td><td>−85.9 vs −98.4</td><td>3.3 / 0.092</td><td>−0.05</td><td>없음</td><td>단독</td></tr><tr><td>2026-05-29 08:30</td><td>(컨센 없음)</td><td>9.0 / 0.195</td><td>−0.13</td><td>없음</td><td>단독</td></tr><tr><td>2026-06-26 08:30</td><td>−105.8 vs −85.0</td><td>3.7 / 0.090</td><td>−0.03</td><td>없음</td><td>단독, 큰 하방 놀람에도 작음</td></tr><tr><td>2026-07-28 08:30</td><td>−101.5 vs −98.0</td><td>9.3 / 0.227</td><td>−0.15</td><td>없음</td><td>단독</td></tr><tr><td>2026-09-30 08:30</td><td>−132.6 vs −108.5</td><td>25.0 / 0.592</td><td>+0.49</td><td>PCE·GDP·ADP</td><td>PCE 하회 급등(Kitco) — 분리 불가</td></tr><tr><td>2025-09-25 08:30</td><td>−85.5 vs −95.2</td><td>11.7 / 0.294</td><td>−0.26</td><td>GDP·내구재·청구</td><td>동반 몫</td></tr><tr><td>2026-02-19 08:30</td><td>(미확인)</td><td>12.9 / 0.252</td><td>+0.11</td><td>정식 무역수지·청구</td><td>업무 중단 뒤 합본 발표</td></tr></table>
+<h4>5. 조건부 시나리오 표</h4>
+<table><tr><th>조건</th><th>금 방향(이론)</th><th>크기 기대(실측 기반)</th><th>주의</th></tr><tr><td>단독일, 컨센 근처</td><td>중립</td><td>5분 ≈6달러(단독 중앙)</td><td>08:30 평일 기저 0.108% 와 비슷</td></tr><tr><td>단독일, 적자 크게 확대(≤ −20B)</td><td>금↑(약)</td><td>5분 p90 ≈9~14달러</td><td>06-26 사례는 반응 거의 없음</td></tr><tr><td>다른 08:30 지표 동시</td><td>동반 지표가 결정</td><td>동반 가족 분포 사용</td><td>이 가족 몫 분리 불가</td></tr></table>
+<h4>6. 겹치는 이벤트·주의점</h4>
+<ul><li>월말 PCE·분기 GDP·내구재와 자주 같은 날(2027-01-27 은 내구재 + FOMC(Federal Open Market Committee, 연방공개시장위원회(미 연준 금리결정회의))).</li><li>정부 업무 중단 시 일정이 사라지거나 정식 무역수지와 합쳐 나온다(2025-10~2026-01).</li></ul>
+<h4>7. 학술·분석 문헌</h4>
+<ul><li>(미확인 — 이번 run 예산 밖). 정식 무역수지 가족 <a href="../events/US Trade Balance.html">00_프로필</a> 참고.</li></ul>
+<h4>8. 결론</h4>
+<ul><li><strong>무시(제안)</strong> — 기계 판정 주의(n=10 5분 0.200/0.323%)는 겹친 날 몫. 단독 n=4 0.144/0.218% vs 08:30 대조 0.108/0.227% → 순증분 작음. n&lt;8 이라 잠정, 12-28 단독 발생으로 n+1. 캘린더 등록은 월간 갱신 안건(무시 행).</li></ul>
+<h2>3. 과거 영향 실측 (GC 1분봉 2025-07 ~ 2026-10, <code>gold_events_impact_by_family.csv</code>)</h2>
+<p>(미확인 — 실측 표본 없음)</p>
+<p><strong>놀람(실제−컨센서스) vs 반응</strong> (<code>gold_event_surprise.py</code>, <code>US Advance Goods Trade_surprise.md</code>)</p>
+<ul><li>|놀람| vs 5분 이동폭 Spearman ρ = <strong>-0.14</strong> (n=7); vs 15분 ρ = 0.32</li><li>부호 일치율(상방 놀람→금↓, 하방 놀람→금↑) = <strong>0.57</strong> (n=7; 0.5 = 무작위)</li><li>상방 놀람 n=2: 5분 이동폭 중앙 0.19%, 순방향 중앙 -0.16%</li><li>하방 놀람 n=5: 5분 이동폭 중앙 0.14%, 순방향 중앙 -0.03%</li></ul>
+<table><tr><th>¦놀람¦ 3분위</th><th>n</th><th>범위</th><th>5분 중앙 %</th><th>5분 p90 %</th><th>진정 중앙(분)</th></tr><tr><td>소</td><td>3</td><td>3.50~12.50</td><td>0.23</td><td>0.28</td><td>0</td></tr><tr><td>중</td><td>2</td><td>16.20~19.80</td><td>0.11</td><td>0.13</td><td>0</td></tr><tr><td>대</td><td>2</td><td>20.80~24.10</td><td>0.34</td><td>0.54</td><td>26</td></tr></table>
+<p>큰 반응 3건(놀람 크기와 대조): 2026-09-30 놀람 -24.10 → 5분 0.59%; 2025-09-25 놀람 +9.70 → 5분 0.29%; 2026-07-28 놀람 -3.50 → 5분 0.23%</p>
+<p><strong>제안 놀람 문턱(통계적)</strong>: |놀람| ≥ 19.82B (상위 1/3). 단, ρ&lt;0.3 이면 놀람 크기가 반응을 설명하지 못하므로 문턱은 &#x27;참고&#x27;로만 쓰고 등급은 반응 분포(프로필 §3)로 정한다.</p>
+<h2>4. 발생별 기록 (0건, <code>gold_events_event_occurrences.csv</code>)</h2>
+<p>(미확인 — 1분봉 실측 구간에 발생 없음 또는 가족 매핑 없음)</p>
+<h2>5. 발생별 전망·결과</h2>
+<ul><li>폴더 <code>US Advance Goods Trade/발생/</code> 에 <code>YYYY-MM-DD.md</code> 한 장씩. 예측 런이 <strong>전망</strong>(컨센서스·놀람 문턱·조건부 시나리오·예상 폭)을 쓰고, 복기 런이 같은 파일에 <strong>결과</strong>(실제값·1/5/60분 이동·방향·원인 분류 A~H)를 덧붙인다. 형식: <code>규칙/21_이벤트 분석 자료.md</code>.</li><li>지금까지 작성된 것:</li><ul><li><a href="../events/US Advance Goods Trade/2026-12-28.html">2026-12-28</a></li></ul></ul>
+<h2>6. 조사 과제 (미확인)</h2>
+<ul><li>메커니즘·정상 범위·놀람 문턱 — 읽기 노트에 없음. 웹 조사(영어) 뒤 §7 에 출처와 함께 기록</li><li>실측 반응 — 1분봉 이벤트 연구에 가족 추가 요청(@datacollect / gold_events_phase2.py)</li></ul>
+<h2>7. 사람 메모</h2>
+<ul><li>(봇, 2026-12-23) 신규 가족 run 생성. 처음 본 날 11-27(작업목록 §2 &#x27;미 상품수지 advance&#x27; 후보, <code>US_Advance_Goods_Trade_surprise.csv</code> 11-27 1행).</li></ul>
+<h3>등록 전 수동 프로필</h3>
+<p>(캘린더 등록 때 위 §1~§6이 자동 생성본으로 바뀌어, 손으로 쓴 실측·설명을 옮겨 둔다. 일정과 등급은 위가 최신이다.)</p>
 <details class="co co-tip" open><summary>📖 US Advance Goods Trade(미 상품수지 속보) 쉽게 — 08:30 ET 의 무역 속보, 대부분 큰 지표와 같은 분이라 홀로는 작음</summary><ul><li><strong>약어 풀이</strong>: Census(미 인구조사국, 발표 기관) · BEA(Bureau of Economic Analysis, 미 경제분석국) · GDP(Gross Domestic Product, 국내총생산) · PCE(Personal Consumption Expenditures, 개인소비지출 물가) · ET(미 동부시각) · KST(한국시각)</li></ul>
 <ul><li><strong>간단히</strong>: 정식 무역수지(약 1주 뒤)보다 먼저 나오는 &#x27;상품만&#x27; 속보와 도매·소매 재고 속보. 적자가 크면 GDP 순수출 추정이 깎인다.</li></ul>
 <ul><li><strong>금값에 주는 영향</strong>: 10건 5분 중앙 9.2달러(0.200%)지만 6건이 PCE·GDP·내구재·실업수당 등과 같은 분. 홀로 나온 4건은 6.4달러(0.144%) — 같은 08:30 의 지표 없는 평일(0.108%)보다 약간 큼, 표본 4건이라 잠정.</li></ul></details>
 <blockquote>숫자는 <code>/Volumes/MyNas/Analysis/gold_events/candidates/US_Advance_Goods_Trade_sim.md</code>·<code>_sim.csv</code>·<code>US_Advance_Goods_Trade_clean_sim.md</code>·<code>US_0830_control_noMacro_sim.md</code>(GC(Gold futures, COMEX(Commodity Exchange Inc., 뉴욕상품거래소) 금 선물) 1분봉 시뮬, 2026-12-23)·<code>/Volumes/MyNas/Analysis/gold_events/surprise/US Advance Goods Trade_surprise.md</code> 에서만 옴. 매매 조언 아님.</blockquote>
-<h2>1. 무엇·언제</h2>
+<h4>1. 무엇·언제</h4>
 <ul><li><strong>Advance Economic Indicators Report</strong>(Census): 전월 상품 무역수지 속보 + 도매·소매 재고 속보. <strong>08:30 ET 고정</strong>(&quot;All releases occur at 8:30am (Eastern)&quot; — https://census.gov/econ/indicators/release_schedule.html). KST 22:30(겨울)/21:30(여름) → <strong>미국 세션</strong> 개장 1시간 전.</li><li>과거 일시(1차 출처 Census 연간 일정 목록 https://www.census.gov/economic-indicators/calendar-listview-2025.html · <code>-2026.html</code>): 1분봉 범위(2025-07-29~2026-10-14) 안 10건 — 2025-07-29·08-29·09-25 · 2026-02-19·04-29·05-29·06-26·07-28·08-27·09-30. 2025-10~2026-01 은 연방정부 업무 중단 여파로 Advance 보고서 없음(목록에 없음; 2026-02-19 는 정식 무역수지와 같은 날 동시 발표). → <code>candidates/US_Advance_Goods_Trade_dates.csv</code>(13행, 10-28·11-27·12-28 봉 범위 밖).</li><li>실제값·컨센 이력: FX(Foreign Exchange, 외환) Blue https://api.fxblue.com/calendar/item/Goods_Trade_Balance_US (2023-12~2026-12; 컨센은 Advance 발표 행에만, 정식 무역수지 날 행은 같은 항목에 섞여 있음 — 쓰지 않음).</li><li>예정(Census 일정표): <strong>2026-12-28(월) 08:30 ET / 22:30 KST</strong>(11월분) · 2027-01-27(수, FOMC(Federal Open Market Committee, 연방공개시장위원회(미 연준 금리결정회의))·내구재 같은 날) · 02-26 · 03-26 · 04-28 · 05-28 · 06-28 · 07-28 · 08-27 · 09-30 · 10-27 · 11-26 · 12-27.</li><li>분류 제안 <code>macro_us</code> · 일정 신뢰도 <code>high</code>(공식 일정표).</li></ul>
-<h2>2. 왜 금을 움직이나 (요약 — 상세는 <a href="../events/US Advance Goods Trade.html">01_메커니즘 조사</a>)</h2>
+<h4>2. 왜 금을 움직이나 (요약 — 상세는 <a href="../events/US Advance Goods Trade.html">01_메커니즘 조사</a>)</h4>
 <p>GDP 순수출 경로(약함): 적자 확대 → 분기 GDP 추정 하향 → 성장·금리 기대 소폭↓ → 금 소폭↑. 재고 속보도 GDP 재고투자로 같은 경로. 정식 무역수지 가족(US Trade Balance)과 같은 정보를 먼저 주지만 시장 주목도는 낮다(FX Blue &quot;typical/expected market impact … low&quot;).</p>
-<h2>3. 과거 영향 실측 (GC 1분봉 2025-07-29 ~ 2026-10-14, 시뮬 2026-12-23)</h2>
+<h4>3. 과거 영향 실측 (GC 1분봉 2025-07-29 ~ 2026-10-14, 시뮬 2026-12-23)</h4>
 <table><tr><th>실측 가족</th><th>n</th><th>1분 중앙/p90 (%)</th><th>5분 중앙/p90 (%)</th><th>15분 중앙/p90 (%)</th><th>60분 중앙/p90 (%)</th><th>진정 중앙/p90 (분)</th><th>거래량 ×(0~4분)</th><th>p99 초과 비율</th><th>제안 등급</th></tr><tr><td>US Advance Goods Trade (전체)</td><td>10</td><td>0.102 / 0.274</td><td><strong>0.200 / 0.323</strong></td><td>0.217 / 0.518</td><td>0.359 / 0.597</td><td>2 / 32</td><td>1.24</td><td>0.10</td><td>주의(기계)</td></tr><tr><td>단독일(08:15~08:45 다른 가족 없음)</td><td>4</td><td>0.054 / 0.069</td><td>0.144 / 0.218</td><td>0.217 / 0.252</td><td>0.219 / 0.406</td><td>0 / 3</td><td>0.93</td><td>0.00</td><td>주의(잠정, n&lt;8)</td></tr><tr><td>겹친 날(PCE·GDP·내구재·청구·ADP(Automatic Data Processing (National Employment Report), ADP 민간고용보고서)·정식 무역수지)</td><td>6</td><td>—</td><td>0.229 / 0.443</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>(동반 가족 몫)</td></tr><tr><td>2026-09-30 제외</td><td>9</td><td>—</td><td>0.195 / 0.260</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>대조: 08:30 ET 지표 없는 평일</td><td>164</td><td>—</td><td>0.108 / 0.227</td><td>0.186 / —</td><td>— / 0.872</td><td>— / 22</td><td>1.10</td><td>—</td><td>—</td></tr></table>
 <ul><li>달러 환산(sim.csv): 1분 중앙 4.3 / p90 13.3달러 · <strong>5분 9.2 / 14.1달러</strong> · 15분 9.6 / 20.8 · 60분 16.2 / 25.2. 단독일 5분 6.4 / 9.2달러.</li><li>순증분(단독일 − 대조): 5분 중앙 +0.036%p, p90 −0.009%p → 실질 차이 작음. 기계 판정 &#x27;주의&#x27;는 겹친 날 몫.</li><li>5분 순방향 상승 3/10 — 방향 정보 약함.</li><li><strong>이상치</strong>: 2026-09-30 5분 25.0달러(0.592%, p99 초과, 거래량 5.8배) — 같은 분 PCE(근원 3.0% vs 3.3% 하회)·GDP 2.2% vs 1.5%·ADP(08:15) 동시, 금 &#x27;세션 고점으로 급등&#x27; 뒤 되돌림(Kitco https://www.kitco.com/news/article/2026-09-30/gold-price-rockets-session-highs-us-economy-rises-22-q2-pce-inflation-rises · FXStreet https://www.fxstreet.com/news//gold-struggles-for-direction-ahead-of-feds-preferred-pce-inflation-data-202609301104 ) → <strong>분리 불가</strong>, 제외 중앙 0.195%(9.0달러) 병기.</li></ul>
-<h3>놀람(실제−컨센) — <code>surprise/US Advance Goods Trade_surprise.md</code> (n=7, 2026-12-23)</h3>
+<h5>놀람(실제−컨센) — <code>surprise/US Advance Goods Trade_surprise.md</code> (n=7, 2026-12-23)</h5>
 <ul><li>|놀람| vs 5분 Spearman ρ = <strong>−0.14</strong>, vs 15분 0.32 · 부호 일치율 <strong>0.57</strong>(n=7; 상방(적자 축소)→금↓). 통계 문턱 |놀람| ≥19.8B(참고만).</li><li>ρ&lt;0.3 → 놀람 크기가 반응을 설명하지 못함. 컨센 출처는 FX Blue(일부 날 컨센 없음).</li></ul>
-<h2>4. 차단 창 제안</h2>
+<h4>4. 차단 창 제안</h4>
 <ul><li>단독 발생일: <strong>무시</strong> → 창 없음, &#x27;확인용 주의 시각&#x27; 08:25~08:40 ET 만.</li><li>다른 08:30 지표와 겹치는 날: 그 가족의 창(PCE·GDP·청구 주의/금지)에 포함 — 따로 창을 두지 않는다.</li></ul>
-<h2>5. 다음 발생</h2>
+<h4>5. 다음 발생</h4>
 <ul><li><strong>2026-12-28(월) 08:30 ET / 22:30 KST</strong>(11월분, 미국 세션) — <a href="../events/US Advance Goods Trade/2026-12-28.html">2026-12-28</a>. 같은 분 다른 미 지표 없음(캘린더 CSV 12-28 행: UK bank holiday·OG(Gold options (COMEX ticker), COMEX 금 옵션 종목코드) 만기 13:30·COT(Commitments of Traders, CFTC 투자자별 포지션 보고서) 15:30) → <strong>단독 표본 +1</strong> 기회.</li><li>2027-01-27(수) 08:30 — 내구재(주의) 같은 분, FOMC 14:00 같은 날.</li></ul>
-<h2>6. 조사 과제</h2>
-<ul><li>단독일 n=4 → 1분봉 확장 시 2023-12~2025-06 Advance 일자(FX Blue·Census 2024 목록) 추가해 n≥8.</li><li>컨센 이력 보강(Investing 이력표, FX Blue 빈칸 날).</li></ul>
-<h2>7. 사람 메모</h2>
-<ul><li>(봇, 2026-12-23) 신규 가족 run 생성. 처음 본 날 11-27(작업목록 §2 &#x27;미 상품수지 advance&#x27; 후보, <code>US_Advance_Goods_Trade_surprise.csv</code> 11-27 1행).</li></ul></div></body></html>
+<h4>6. 조사 과제</h4>
+<ul><li>단독일 n=4 → 1분봉 확장 시 2023-12~2025-06 Advance 일자(FX Blue·Census 2024 목록) 추가해 n≥8.</li><li>컨센 이력 보강(Investing 이력표, FX Blue 빈칸 날).</li></ul></div></body></html>
